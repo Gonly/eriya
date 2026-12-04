@@ -173,7 +173,7 @@
 - return_desk_helper_identity：99%（Day131结算。今日此线无新进展，维持原判(99%)）
 - old_copper_waterway_probe：98%（Day131结算。今日此线无新进展，维持原判(90%)）
 - copper_patina_disappearance：71%（Day131结算。今日此线无新进展，维持原判(71%)）
-- return_log_page_swap_trace：72%（Day131结算。今日此线无新进展，维持原判(72%)）
+- return_log_page_swap_trace：78%（Day131结算。今日此线无新进展，维持原判(72%)）
 - creature_lair_waterway_link：30%（Day131结算。今日此线无新进展，维持原判(24%)）
 - waterway_carrier_trace：58%（Day131结算。今日此线无新进展，维持原判(52%)）
 
@@ -182,16 +182,16 @@
 - amulet_note_source_trace：19%（Day131结算。今日此线无新进展，维持原判(19%)）
 - green_bait_target_trace：36%（Day131结算。今日此线无新进展，维持原判(36%)）
 - notice_countdown_check：60%（Day131结算。今日此线无新进展，维持原判(60%)）
-- copper_plaque_registry_year：42%（Day131结算。今日此线无新进展，维持原判(42%)）
+- copper_plaque_registry_year：46%（Day131结算。今日此线无新进展，维持原判(42%)）
 - hiding_place_migration_check：100%（Day126结算。柴房当天作废(锅底一圈绿膜＝她睡的地方就是他们配绿的地方)→第六次改点到城南渡口废船棚：没有铺、没有形状、潮、冰在夜里一格一格地裂；离第五家只两条街，近也危险(98%→100%)）
 - copy_of_vertical_mark_trace：79%（Day131结算。牌背「代」字上那道带钩的竖与登记簿「文□」一族、底册被挖补的竖同手⇒那批牌是同一个人一枚一枚亲手封的，签名链从册子落到牌背(69%→76%)）
 - identity_substitution_risk：100%（Day130结算。「代」字从秤房代称栏搬到掌形牌背上，旧秤房门槛那个被凿开的圆口今天被红蜡描了一遍、门槛外多出第三双脚印⇒钩子被涂成他们的颜色，替身已从墙上走下来(95%→100%)）
-- evidence_seal_discipline：94%（Day131结算。红蜡被他们收走、牌背蜡是手按的⇒红蜡两头都不是她的证据，证物规矩再加一条：他们按出来的蜡也是认她的东西(88%→90%)）
+- evidence_seal_discipline：98%（Day131结算。红蜡被他们收走、牌背蜡是手按的⇒红蜡两头都不是她的证据，证物规矩再加一条：他们按出来的蜡也是认她的东西(88%→90%)）
 - paper_issuer_trace：33%（Day131结算。今日此线无新进展，维持原判(33%)）
 - second_unhooked_signer_trace：72%（Day131结算。登记簿今天那行「行脚」笔迹更硬、笔画收得紧，与她昨天的不一样⇒批签栏外另有一支笔在册子上落名(62%→65%)）
 - batch307_no1_plate_trace：58%（Day131结算。今日此线无新进展，维持原判(58%)）
 - ledger_graft_execution_trace：72%（Day131结算。今日此线无新进展，维持原判(72%)）
-- third_party_ledger_page_check：33%（Day131结算。今日此线无新进展，维持原判(33%)）
+- third_party_ledger_page_check：37%（Day131结算。今日此线无新进展，维持原判(33%)）
 - hooked_vertical_signer_trace：58%（Day131结算。追踪者比对登记簿「文□」一族、底册被挖补的竖、护身符一竖与牌背带钩竖⇒同一个人确认(52%→58%)）
 - copper_scrub_cuprum_line：56%（Day131结算。今日此线无新进展，维持原判(56%)）
 - beast_hair_and_swapped_floor_trace：37%（Day131结算。今日此线无新进展，维持原判(37%)）
@@ -202,7 +202,7 @@
 - void_ledger_signer_uniqueness_check：11%（Day131结算。今日此线无新进展，维持原判(11%)）
 - yu_signer_old_ledger_trace：22%（Day131结算。今日此线无新进展，维持原判(22%)）
 - three_toed_coppersmith_trace：34%（Day131结算。今日此线无新进展，维持原判(34%)）
-- copper_patina_on_hand_trace：55%（Day131结算。今日此线无新进展，维持原判(53%)）
+- copper_patina_on_hand_trace：58%（Day131结算。今日此线无新进展，维持原判(53%)）
 - one_sheet_many_safes：61%（Day131结算。她留半份炒米在药柜脚下做「屋里还有别人住过」的假壳⇒空壳策略再用一次(53%→57%)）
 
 - investigation_team_search：29%（Day131结算。今日此线无新进展，维持原判(29%)）
@@ -222,7 +222,7 @@
 - monthly_iron_bag_line：94%（Day131结算。今日此线无新进展，维持原判(94%)）
 - melted_key_remainder_trace：32%（Day131结算。今日此线无新进展，维持原判(32%)）
 - first_day_bag_watch：66%（Day131结算。今日此线无新进展，维持原判(66%)）
-- return_log_page_swap_trace：72%（Day131结算。今日此线无新进展，维持原判(72%)）
+- return_log_page_swap_trace：78%（Day131结算。今日此线无新进展，维持原判(72%)）
 - return_desk_helper_identity：99%（Day131结算。今日此线无新进展，维持原判(99%)）
 - old_copper_waterway_probe：98%（Day131结算。今日此线无新进展，维持原判(90%)）
 - copper_patina_disappearance：71%（Day131结算。今日此线无新进展，维持原判(71%)）
@@ -238,14 +238,14 @@
 - soup_stall_knowledge_trace：39%（Day131结算。今日此线无新进展，维持原判(39%)）
 - green_bait_waiter_trace：18%（Day131结算。今日此线无新进展，维持原判(18%)）
 - notice_countdown_check：60%（Day131结算。今日此线无新进展，维持原判(60%)）
-- copper_plaque_registry_year：42%（Day131结算。今日此线无新进展，维持原判(42%)）
+- copper_plaque_registry_year：46%（Day131结算。今日此线无新进展，维持原判(42%)）
 - hiding_place_migration_check：100%（Day126结算。柴房当天作废(锅底一圈绿膜＝她睡的地方就是他们配绿的地方)→第六次改点到城南渡口废船棚：没有铺、没有形状、潮、冰在夜里一格一格地裂；离第五家只两条街，近也危险(98%→100%)）
 - copy_of_vertical_mark_trace：79%（Day131结算。牌背「代」字上那道带钩的竖与登记簿「文□」一族、底册被挖补的竖同手⇒那批牌是同一个人一枚一枚亲手封的，签名链从册子落到牌背(69%→76%)）
 - identity_substitution_risk：100%（Day130结算。「代」字从秤房代称栏搬到掌形牌背上，旧秤房门槛那个被凿开的圆口今天被红蜡描了一遍、门槛外多出第三双脚印⇒钩子被涂成他们的颜色，替身已从墙上走下来(95%→100%)）
-- evidence_seal_discipline：94%（Day131结算。红蜡被他们收走、牌背蜡是手按的⇒红蜡两头都不是她的证据，证物规矩再加一条：他们按出来的蜡也是认她的东西(88%→90%)）
+- evidence_seal_discipline：98%（Day131结算。红蜡被他们收走、牌背蜡是手按的⇒红蜡两头都不是她的证据，证物规矩再加一条：他们按出来的蜡也是认她的东西(88%→90%)）
 - batch307_no1_plate_trace：58%（Day131结算。今日此线无新进展，维持原判(58%)）
 - ledger_graft_execution_trace：72%（Day131结算。今日此线无新进展，维持原判(72%)）
-- third_party_ledger_page_check：33%（Day131结算。今日此线无新进展，维持原判(33%)）
+- third_party_ledger_page_check：37%（Day131结算。今日此线无新进展，维持原判(33%)）
 - hooked_vertical_signer_trace：58%（Day131结算。追踪者比对登记簿「文□」一族、底册被挖补的竖、护身符一竖与牌背带钩竖⇒同一个人确认(52%→58%)）
 - copper_scrub_cuprum_line：56%（Day131结算。今日此线无新进展，维持原判(56%)）
 - paper_issuer_trace：33%（Day131结算。今日此线无新进展，维持原判(33%)）
@@ -258,11 +258,11 @@
 - void_ledger_signer_uniqueness_check：11%（Day131结算。今日此线无新进展，维持原判(11%)）
 - yu_signer_old_ledger_trace：22%（Day131结算。今日此线无新进展，维持原判(22%)）
 - three_toed_coppersmith_trace：34%（Day131结算。今日此线无新进展，维持原判(34%)）
-- copper_patina_on_hand_trace：55%（Day131结算。今日此线无新进展，维持原判(53%)）
+- copper_patina_on_hand_trace：58%（Day131结算。今日此线无新进展，维持原判(53%)）
 - one_sheet_many_safes：61%（Day131结算。她留半份炒米在药柜脚下做「屋里还有别人住过」的假壳⇒空壳策略再用一次(53%→57%)）
-- name_on_scale_trace：92%（Day131结算。刻「代」的秤进城挂上脚行⇒「代」这个位子开始有了秤(78%→82%)）
+- name_on_scale_trace：95%（Day131结算。刻「代」的秤进城挂上脚行⇒「代」这个位子开始有了秤(78%→82%)）
 - anchor_copied_template_trace：44%（Day131结算。过夜点第十二次改到城南汤屋后巷热水桶摊后棚角，抄件埋进摊底空木桶夹层(36%→39%)）
-- fake_scene_hijack_trace：68%（Day131结算。染坊第五次：绳上挂的不再是布而是一双鞋底朝外的旧靴，灰冷了⇒他们在把「我住过这里」做成一件能挂起来的东西(53%→56%)）
+- fake_scene_hijack_trace：76%（Day131结算。染坊第五次：绳上挂的不再是布而是一双鞋底朝外的旧靴，灰冷了⇒他们在把「我住过这里」做成一件能挂起来的东西(53%→56%)）
 - torn_receipt_corner_trace：18%（Day131结算。今日此线无新进展，维持原判(18%)）
 - copper_green_rainless_night：15%（Day131结算。今日此线无新进展，维持原判(15%)）
 - buyer_recruit_offer：19%（Day131结算。今日此线无新进展，维持原判(19%)）
@@ -272,21 +272,21 @@
 - midnight_scale_deal_name：24%（Day131结算。今日此线无新进展，维持原判(24%)）
 
 
-- feature_leak_filter：81%（Day131结算。名目被复制、被撕页⇒记录本身就是筛子，记录之外也在筛(71%→74%)）
+- feature_leak_filter：85%（Day131结算。名目被复制、被撕页⇒记录本身就是筛子，记录之外也在筛(71%→74%)）
 - scale_house_as_workplace：56%（Day131结算。今日此线无新进展，维持原判(53%)）
 - buyer_fourth_price_name：39%（Day131结算。今日此线无新进展，维持原判(39%)）
 - scene_restoration_making：63%（Day131结算。五处复看：三处被收、一处被腾、一处被撕⇒他们不在找她，在整理一个她的形状(47%→52%)）
-- copper_mold_mass_production：84%（Day131结算。留坑是给她看、填坑是他们自己销账⇒量产线在改刻与销号两端同时推进(74%→78%)）
-- balance_rod_scale_number_trace：66%（Day131结算。城外号已走到「伍」，厚账只记手数不记人⇒城外那套号的编号规则露头(52%→55%)）
-- scale_weight_inscription_trace：68%（Day131结算。砣背正式刻上「伍」，掌形凹痕被雪压平⇒刻号工序已从空砣进到成字(52%→58%)）
+- copper_mold_mass_production：96%（Day131结算。留坑是给她看、填坑是他们自己销账⇒量产线在改刻与销号两端同时推进(74%→78%)）
+- balance_rod_scale_number_trace：80%（Day131结算。城外号已走到「伍」，厚账只记手数不记人⇒城外那套号的编号规则露头(52%→55%)）
+- scale_weight_inscription_trace：75%（Day131结算。砣背正式刻上「伍」，掌形凹痕被雪压平⇒刻号工序已从空砣进到成字(52%→58%)）
 - dai_cheng_signer_trace：88%（Day131结算。牌背「代」字上那道带钩的竖⇒「代」是他一枚一枚亲手按上去的，代称栏变成了批量签名(68%→73%)）
 - dai_counter_old_man_identity：53%（Day131结算。今日此线无新进展，维持原判(50%)）
-- scale_workshop_dai_weight_trace：53%（Day131结算。砣架上的空砣被换成刻「伍」的字砣，掌形凹痕被填平⇒做废砣与被扣面那条线的终点在石场(38%→43%)）
-- dai_scale_number_survey：65%（Day131结算。城南脚行抬来一杆砣背刻「代」的空秤要挂上⇒「代」第一次从城外搬进城里的秤架(47%→53%)）
+- scale_workshop_dai_weight_trace：54%（Day131结算。砣架上的空砣被换成刻「伍」的字砣，掌形凹痕被填平⇒做废砣与被扣面那条线的终点在石场(38%→43%)）
+- dai_scale_number_survey：74%（Day131结算。城南脚行抬来一杆砣背刻「代」的空秤要挂上⇒「代」第一次从城外搬进城里的秤架(47%→53%)）
 - green_paste_brewer_trace：35%（Day131结算。今日此线无新进展，维持原判(35%)）
-- second_standing_position_trace：71%（Day131结算。药柜第七格被塞进一枚空牌⇒他们给她腾位置，是替下一枚有字的牌腾的(57%→62%)）
+- second_standing_position_trace：73%（Day131结算。药柜第七格被塞进一枚空牌⇒他们给她腾位置，是替下一枚有字的牌腾的(57%→62%)）
 - fifth_house_bucket_watch：26%（Day131结算。姜家后门夜里第二次开、方向与城里往城外送空砣相反⇒收锅与提桶的人另有出处(19%→22%)）
-- palm_shape_copper_token：62%（Day131结算。药柜第七格里多了一枚没压字的空掌形牌⇒空牌是给下一个站上去的人的(50%→56%)）
+- palm_shape_copper_token：70%（Day131结算。药柜第七格里多了一枚没压字的空掌形牌⇒空牌是给下一个站上去的人的(50%→56%)）
 - fake_rust_recipe_source：37%（Day131结算。今日此线无新进展，维持原判(37%)）
 - token_pickup_stranger_trace：45%（Day131结算。戴斗笠的宽肩人昨夜在崔家窝棚前走过三趟、三趟都不弯腰⇒他是来看有没有人去捡，不是来捡的(40%→45%)）
 - folded_paper_writer_trace：33%（Day131结算。登记簿那行「行脚」笔迹比她的硬、笔画收得紧⇒另一支笔在册子上落名(22%→25%)）
@@ -294,19 +294,19 @@
 - wax_supplier_hunchback_trace：37%（Day131结算。姜家不再需要外头买的蜡，自己熬⇒驼背老头今年缺席的缘由坐实一半(28%→31%)）
 - fifth_workshop_couple_trace：46%（Day131结算。姜家后门昨夜第二次开，送出去的是一枚空砣⇒姜家也在往外送他们的器(36%→40%)）
 - name_protection_rule：80%（Day131结算。名目被用第二次就成册，空牌被塞进她的格子⇒名字之外的位子也会被人顶替(66%→71%)）
-- green_outsider_apprentice：22%（Day131结算。今日此线无新进展，维持原判(22%)）
-- five_house_palm_token_wall：52%（Day131结算。那排掌形牌从正屋挪到侧门框、背面朝外，墙上共见六枚、连门框一枚共七枚；其中一枚牌背压「代」带钩竖⇒墙上那排的数与来路开始可核(36%→45%)）
+- green_outsider_apprentice：25%（Day131结算。今日此线无新进展，维持原判(22%)）
+- five_house_palm_token_wall：57%（Day131结算。那排掌形牌从正屋挪到侧门框、背面朝外，墙上共见六枚、连门框一枚共七枚；其中一枚牌背压「代」带钩竖⇒墙上那排的数与来路开始可核(36%→45%)）
 - two_shift_dai_weighers：25%（Day131结算。今日此线无新进展，维持原判(25%)）
 - gate_registry_short_vertical：58%（Day131结算。她写「行脚」那一页整页被撕走，毛边捏撕；今天卯时已有人写了一行「行脚」(42%→48%)）
 - wax_bucket_carrier：16%（Day131结算。今日此线无新进展，维持原判(16%)）
 - hunchback_wax_middleman：28%（Day131结算。姜家连蜡也不从他手里过了⇒中间人这条线正在被掐断(26%→28%)）
 - town_crier_shadow_stranger：61%（Day131结算。脚行卸炭口抬来一杆刻「代」字的空砣秤要挂上，城外那口锅第一次把位置搬进城里；戴斗笠的宽肩人(北门石场过秤人)昨夜三趟不走样地经过崔家窝棚前(41%→48%)）
-- identity_forged_by_hand：62%（Day131结算。「行脚」被另一个笔迹抢先用上⇒替身不只在墙上，已经落进了册子(44%→49%)）
+- identity_forged_by_hand：63%（Day131结算。「行脚」被另一个笔迹抢先用上⇒替身不只在墙上，已经落进了册子(44%→49%)）
 - fifth_house_side_door_woman：16%（Day131结算。老修女今天把帘子掀开一多半、不躲了⇒姜家这条门不再需要她来(7%→9%)）
 - mark_erased_by_hand：23%（Day131结算。石场木架上那个掌形凹痕被填平、掌心凹坑被雪压过⇒留坑是给她看，填坑是他们自己销账，注销动作从门槛扩到石场(14%→18%)）
 - temple_footprint_owner_trace：24%（Day131结算。破土地庙坐坑被人填雪压实、蜡渣被扫净⇒连她待过的形状也在被抹(18%→20%)）
-- gate_pass_by_row：54%（Day131结算。「行脚」被第二个人拿去用上⇒一个名目被用两次就会变成册(25%→29%)）
-- north_gate_stone_scale：57%（Day131结算。砣架上首枚空砣换成刻好「伍」的，木架掌形凹痕被填平，厚账「手数」添一笔短竖⇒城外那套号开始往下记名(30%→36%)）
+- gate_pass_by_row：59%（Day131结算。「行脚」被第二个人拿去用上⇒一个名目被用两次就会变成册(25%→29%)）
+- north_gate_stone_scale：59%（Day131结算。砣架上首枚空砣换成刻好「伍」的，木架掌形凹痕被填平，厚账「手数」添一笔短竖⇒城外那套号开始往下记名(30%→36%)）
 - third_wax_line_red：48%（Day131结算。红蜡三头并清：封牌背、被收走、牌背蜡里有指印的油⇒蜡同时是封条和留底(38%→43%)）
 - cui_family_outside_line：39%（Day131结算。雪里那枚牌一天没人捡，她决定不再接崔小雀塞出的炒米⇒崔家线由她主动断到底(34%→39%)）
 
