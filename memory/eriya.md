@@ -171,7 +171,7 @@
 - second_signal_user_trace：99%（Day137结算（12-07夜）。今日此线无新进展，维持原判(99%)）
 - copper_cuff_owner_trace：96%（Day137结算（12-07夜）。今日此线无新进展，维持原判(96%)）
 - return_desk_helper_identity：99%（Day137结算（12-07夜）。今日此线无新进展，维持原判(99%)）
-- old_copper_waterway_probe：95%（Day137结算（12-07夜）。今日此线无新进展，维持原判(95%)）
+- old_copper_waterway_probe：100%（Day137结算（12-07夜）。今日此线无新进展，维持原判(100%)）
 - copper_patina_disappearance：71%（Day137结算（12-07夜）。今日此线无新进展，维持原判(71%)）
 - return_log_page_swap_trace：78%（Day137结算（12-07夜）。今日此线无新进展，维持原判(78%)）
 - creature_lair_waterway_link：30%（Day137结算（12-07夜）。今日此线无新进展，维持原判(30%)）
@@ -193,7 +193,7 @@
 - ledger_graft_execution_trace：72%（Day137结算（12-07夜）。今日此线无新进展，维持原判(72%)）
 - third_party_ledger_page_check：37%（Day137结算（12-07夜）。今日此线无新进展，维持原判(37%)）
 - hooked_vertical_signer_trace：58%（Day137结算（12-07夜）。今日此线无新进展，维持原判(58%)）
-- copper_scrub_cuprum_line：58%（Day137结算（12-07夜）。铜匠盆里那层水只是洗模子的水，铜屑不是配膏的源头）
+- copper_scrub_cuprum_line：62%（Day137结算（12-07夜）。铜匠盆里那层水只是洗模子的水，铜屑不是配膏的源头）
 - beast_hair_and_swapped_floor_trace：37%（Day137结算（12-07夜）。今日此线无新进展，维持原判(37%)）
 - middleman_offer_trace：52%（Day137结算（12-07夜）。今日此线无新进展，维持原判(52%)）
 - woodshed_intruder_count：49%（Day137结算（12-07夜）。今日此线无新进展，维持原判(49%)）
@@ -201,8 +201,8 @@
 - waterway_third_house_receiver_trace：15%（Day137结算（12-07夜）。过夜点搬到旧运铜水道中段旧闸房，离姜家后院隔着两道弯）
 - void_ledger_signer_uniqueness_check：11%（Day137结算（12-07夜）。今日此线无新进展，维持原判(11%)）
 - yu_signer_old_ledger_trace：22%（Day137结算（12-07夜）。今日此线无新进展，维持原判(22%)）
-- three_toed_coppersmith_trace：52%（Day137结算（12-07夜）。铜匠停手、摊上盖灰布、三副模子全不见、炉灰上结了霜⇒他不是自愿接这一单，是被叫走的）
-- copper_patina_on_hand_trace：62%（Day137结算（12-07夜）。今日此线无新进展，维持原判(62%)）
+- three_toed_coppersmith_trace：66%（Day137结算（12-07夜）。铜匠停手、摊上盖灰布、三副模子全不见、炉灰上结了霜⇒他不是自愿接这一单，是被叫走的）
+- copper_patina_on_hand_trace：64%（Day137结算（12-07夜）。今日此线无新进展，维持原判(64%)）
 - one_sheet_many_safes：61%（Day137结算（12-07夜）。今日此线无新进展，维持原判(61%)）
 
 - investigation_team_search：29%（Day137结算（12-07夜）。今日此线无新进展，维持原判(29%)）
@@ -224,7 +224,7 @@
 - first_day_bag_watch：66%（Day137结算（12-07夜）。今日此线无新进展，维持原判(66%)）
 - return_log_page_swap_trace：78%（Day137结算（12-07夜）。今日此线无新进展，维持原判(78%)）
 - return_desk_helper_identity：99%（Day137结算（12-07夜）。今日此线无新进展，维持原判(99%)）
-- old_copper_waterway_probe：95%（Day137结算（12-07夜）。今日此线无新进展，维持原判(95%)）
+- old_copper_waterway_probe：100%（Day137结算（12-07夜）。今日此线无新进展，维持原判(100%)）
 - copper_patina_disappearance：71%（Day137结算（12-07夜）。今日此线无新进展，维持原判(71%)）
 - creature_lair_waterway_link：30%（Day137结算（12-07夜）。今日此线无新进展，维持原判(30%)）
 - waterway_carrier_trace：58%（Day137结算（12-07夜）。今日此线无新进展，维持原判(58%)）
@@ -247,7 +247,7 @@
 - ledger_graft_execution_trace：72%（Day137结算（12-07夜）。今日此线无新进展，维持原判(72%)）
 - third_party_ledger_page_check：37%（Day137结算（12-07夜）。今日此线无新进展，维持原判(37%)）
 - hooked_vertical_signer_trace：58%（Day137结算（12-07夜）。今日此线无新进展，维持原判(58%)）
-- copper_scrub_cuprum_line：58%（Day137结算（12-07夜）。铜匠盆里那层水只是洗模子的水，铜屑不是配膏的源头）
+- copper_scrub_cuprum_line：62%（Day137结算（12-07夜）。铜匠盆里那层水只是洗模子的水，铜屑不是配膏的源头）
 - paper_issuer_trace：33%（Day137结算（12-07夜）。今日此线无新进展，维持原判(33%)）
 - beast_hair_and_swapped_floor_trace：37%（Day137结算（12-07夜）。今日此线无新进展，维持原判(37%)）
 - second_unhooked_signer_trace：76%（Day137结算（12-07夜）。今日此线无新进展，维持原判(76%)）
@@ -257,12 +257,12 @@
 - waterway_third_house_receiver_trace：15%（Day137结算（12-07夜）。过夜点搬到旧运铜水道中段旧闸房，离姜家后院隔着两道弯）
 - void_ledger_signer_uniqueness_check：11%（Day137结算（12-07夜）。今日此线无新进展，维持原判(11%)）
 - yu_signer_old_ledger_trace：22%（Day137结算（12-07夜）。今日此线无新进展，维持原判(22%)）
-- three_toed_coppersmith_trace：52%（Day137结算（12-07夜）。铜匠停手、摊上盖灰布、三副模子全不见、炉灰上结了霜⇒他不是自愿接这一单，是被叫走的）
-- copper_patina_on_hand_trace：62%（Day137结算（12-07夜）。今日此线无新进展，维持原判(62%)）
+- three_toed_coppersmith_trace：66%（Day137结算（12-07夜）。铜匠停手、摊上盖灰布、三副模子全不见、炉灰上结了霜⇒他不是自愿接这一单，是被叫走的）
+- copper_patina_on_hand_trace：64%（Day137结算（12-07夜）。今日此线无新进展，维持原判(64%)）
 - one_sheet_many_safes：61%（Day137结算（12-07夜）。今日此线无新进展，维持原判(61%)）
 - name_on_scale_trace：97%（Day137结算（12-07夜）。今日此线无新进展，维持原判(97%)）
 - anchor_copied_template_trace：44%（Day137结算（12-07夜）。今日此线无新进展，维持原判(44%)）
-- fake_scene_hijack_trace：79%（Day137结算（12-07夜）。今日此线无新进展，维持原判(79%)）
+- fake_scene_hijack_trace：83%（Day137结算（12-07夜）。今日此线无新进展，维持原判(83%)）
 - torn_receipt_corner_trace：18%（Day137结算（12-07夜）。今日此线无新进展，维持原判(18%)）
 - copper_green_rainless_night：15%（Day137结算（12-07夜）。今日此线无新进展，维持原判(15%)）
 - buyer_recruit_offer：19%（Day137结算（12-07夜）。今日此线无新进展，维持原判(19%)）
@@ -287,36 +287,39 @@
 - second_standing_position_trace：76%（Day137结算（12-07夜）。掌形牌开始按批次被取用，第二站位成形）
 - fifth_house_bucket_watch：26%（Day137结算（12-07夜）。姜家后院柴棚板窗缝里见木架，院里仍在熬东西）
 - palm_shape_copper_token：77%（Day137结算（12-07夜）。第七枚掌形牌被取走⇒牌在被人领走，掌形铜牌开始走流程）
-- fake_rust_recipe_source：52%（Day137结算（12-07夜）。成色差的真正原因是工序不同不是配方不同，配方只有一个，在药铺这一路）
+- fake_rust_recipe_source：60%（Day137结算（12-07夜）。成色差的真正原因是工序不同不是配方不同，配方只有一个，在药铺这一路）
 - token_pickup_stranger_trace：45%（Day137结算（12-07夜）。今日此线无新进展，维持原判(45%)）
 - folded_paper_writer_trace：29%（Day137结算（12-07夜）。今日此线无新进展，维持原判(29%)）
 - empty_row_on_roster：40%（Day137结算（12-07夜）。「行脚」那个名目仍在被第二个人拿去用）
 - wax_supplier_hunchback_trace：39%（Day137结算（12-07夜）。姜家今天改送一小把晒干的麻黄、不再送蜡⇒驼背老头这条线被掐得更紧）
-- fifth_workshop_couple_trace：52%（Day137结算（12-07夜）。染坊后院墙外听见锅盖响与两人报数，姜家后院实景露头⇒院里分工开始可辨）
-- name_protection_rule：85%（Day137结算（12-07夜）。医棚里他们改问「那姑娘的手是干活的手还是拿剑的手」⇒他们要的不只是掌，还要「用法」）
+- fifth_workshop_couple_trace：61%（Day137结算（12-07夜）。染坊后院墙外听见锅盖响与两人报数，姜家后院实景露头⇒院里分工开始可辨）
+- name_protection_rule：88%（Day137结算（12-07夜）。医棚里他们改问「那姑娘的手是干活的手还是拿剑的手」⇒他们要的不只是掌，还要「用法」）
 - green_outsider_apprentice：26%（Day137结算（12-07夜）。今日此线无新进展，维持原判(26%)）
-- five_house_palm_token_wall：68%（Day137结算（12-07夜）。墙上连门框共七枚，今天第七枚被取走⇒牌子在被一个个领走）
+- five_house_palm_token_wall：70%（Day137结算（12-07夜）。墙上连门框共七枚，今天第七枚被取走⇒牌子在被一个个领走）
 - two_shift_dai_weighers：27%（Day137结算（12-07夜）。今日此线无新进展，维持原判(27%)）
 - gate_registry_short_vertical：58%（Day137结算（12-07夜）。今日此线无新进展，维持原判(58%)）
 - wax_bucket_carrier：16%（Day137结算（12-07夜）。今日此线无新进展，维持原判(16%)）
 - hunchback_wax_middleman：37%（Day137结算（12-07夜）。姜家转做药材，驼背老头彻底出局）
 - town_crier_shadow_stranger：66%（Day137结算（12-07夜）。左耳缺一块的瘦高男人今天出现在药铺、买盐、问「能让手心永远是凉的药」⇒同一张脸在换线跑）
-- identity_forged_by_hand：68%（Day137结算（12-07夜）。染坊绳上挂着一件湿的、领口翻出新里子的破口袄⇒替身今天洗过、换了里子，壳子在做活衣）
+- identity_forged_by_hand：72%（Day137结算（12-07夜）。染坊绳上挂着一件湿的、领口翻出新里子的破口袄⇒替身今天洗过、换了里子，壳子在做活衣）
 - fifth_house_side_door_woman：16%（Day137结算（12-07夜）。今日此线无新进展，维持原判(16%)）
 - mark_erased_by_hand：22%（Day137结算（12-07夜）。第七枚牌被干净取走，钉子上连半截蜡线头都没有⇒取走不是扯，是用）
 - temple_footprint_owner_trace：24%（Day137结算（12-07夜）。今日此线无新进展，维持原判(24%)）
 - gate_pass_by_row：63%（Day137结算（12-07夜）。今日此线无新进展，维持原判(63%)）
-- north_gate_stone_scale：68%（Day137结算（12-07夜）。厚账页脚添「肆 · 手二」；第二格旁多了一片带冻疮疤的小掌印⇒小六的手也被拓了）
+- north_gate_stone_scale：74%（Day137结算（12-07夜）。厚账页脚添「肆 · 手二」；第二格旁多了一片带冻疮疤的小掌印⇒小六的手也被拓了）
 - third_wax_line_red：56%（Day137结算（12-07夜）。暗红蜡封牌背且＝已挂出去⇒红蜡既是封条也是留底）
 - cui_family_outside_line：39%（Day137结算（12-07夜）。今日此线无新进展，维持原判(39%)）
 
 - palm_token_back_wax_seal：57%（Day137结算（12-07夜）。侧门框第七枚被干净取走、剩下六枚背面全封暗红蜡⇒暗红蜡＝已定、已挂出去）
 - cui_family_token_fate：28%（Day137结算（12-07夜）。今日此线无新进展，维持原判(28%)）
-- foot_line_new_hand_trace：40%（Day137结算（12-07夜）。小六的手被拓了（指节硬结疤）⇒他们连脚行生手的手也不放过）
+- foot_line_new_hand_trace：45%（Day137结算（12-07夜）。小六的手被拓了（指节硬结疤）⇒他们连脚行生手的手也不放过）
 - foot_line_first_weighing_trace：35%（Day137结算（12-07夜）。脚行那杆刻「代」的秤照旧挂着，册上「手数」继续往下记）
-- fake_footprint_deception_trace：12%（Day137结算（12-07夜）。干涵洞作废后她改留「变了」的假象：铺盖卷塞石缝、内侧抹左手掌形灰、冰面上按一个歪掌印朝北）
-- palmprint_sample_trace：16%（Day137结算（12-07夜）。拓样只有一份被确认：药碗边/汤屋铜碗/门框/栏杆/货棚柱子五处一处都没真按压；姜家后院木架上那一片蜡掌（五指末端糊的）与一只灌蜡旧右手手套⇒拓样实物落地）
-- sweat_grease_second_formula_trace：13%（Day137结算（12-07夜）。药铺柜上那圈干膏里尝出盐⇒配方只有一个、在药铺这一路；铜匠盆里那层水只是洗模子的水，成色差是工序差不是配方差）
-- dyehouse_back_path_trace：18%（Day137结算（12-07夜）。染坊后院尽头那堵土墙垮了半边，豁口过去就是匠人街后头第五家·姜家的后院⇒那条只有去路没有回路的路今天有回路）
-- copy_of_palmprint_threat：14%（Day137结算（12-07夜）。他们拓到的是掌、手套里拓到的是指，两件零件还没接上，接缝在腕⇒唯一优势从「无解」变成「有缝」）
-- multi_carrier_cross_check：4%（Day137结算（12-07夜）。新规矩落地：右手不碰任何东西；载体三处＝匕首柄内侧「代／柒」、护身符背面砣形、左手腕上自己划的那道线）
+- fake_footprint_deception_trace：16%（Day137结算（12-07夜）。干涵洞作废后她改留「变了」的假象：铺盖卷塞石缝、内侧抹左手掌形灰、冰面上按一个歪掌印朝北）
+- palmprint_sample_trace：24%（Day137结算（12-07夜）。拓样只有一份被确认：药碗边/汤屋铜碗/门框/栏杆/货棚柱子五处一处都没真按压；姜家后院木架上那一片蜡掌（五指末端糊的）与一只灌蜡旧右手手套⇒拓样实物落地）
+- sweat_grease_second_formula_trace：30%（Day137结算（12-07夜）。药铺柜上那圈干膏里尝出盐⇒配方只有一个、在药铺这一路；铜匠盆里那层水只是洗模子的水，成色差是工序差不是配方差）
+- dyehouse_back_path_trace：25%（Day137结算（12-07夜）。染坊后院尽头那堵土墙垮了半边，豁口过去就是匠人街后头第五家·姜家的后院⇒那条只有去路没有回路的路今天有回路）
+- copy_of_palmprint_threat：34%（Day137结算（12-07夜）。他们拓到的是掌、手套里拓到的是指，两件零件还没接上，接缝在腕⇒唯一优势从「无解」变成「有缝」）
+- multi_carrier_cross_check：20%（Day137结算（12-07夜）。新规矩落地：右手不碰任何东西；载体三处＝匕首柄内侧「代／柒」、护身符背面砣形、左手腕上自己划的那道线）
+- wushi_shouyi_identity：0%（Day138结算。新目标：「伍 · 手一」是不是她·新账第一行身份确认。）
+- wrist_seam_trace：58%（Day138结算。接缝在腕·实物验证：柴棚架上那只接好的蜡手，腕口一圈发暗的接缝，卡着她补在旧手套腕口内侧的那一段歪针脚灰线。58%。）
+- wrist_mark_leak_trace：40%（Day138结算。泄位源头落定：他们不是量出腕的位置，是照着她旧手套内侧那道补缝接的⇒她的旧手套内侧写着腕在哪儿。40%。）
