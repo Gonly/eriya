@@ -9,7 +9,7 @@
 
 ## 目标进度
 
-- blank_ledger_first_cell_trace：56%（Day143结算（12-13夜）。石场无字薄册第一格炭笔掌形被擦掉一半（只剩两根指头一半，擦痕新、石粉落在格线上）；砣架上刻「陆」不见了，换上一枚新的无字空砣⇒他们在销她的格，只销一半，45%→56%）
+- blank_ledger_first_cell_trace：68%（Day145结算（12-14夜）。石场薄册第一格今日整格擦净（只留一小段擦不掉的炭线），第二格那枚完整炭笔掌形被划了一道横线（不是擦，是划），砣架彻底空了——昨天那枚无字空砣也被摘走⇒他们先销她的格、后标一笔别的，62%→68%）
 
 - anonymous_note_trace：15%（Day170结算。追踪者再次现身警告，戒指线索追查中。15%→12%。）
 - retired_metalworker_interrogation：65%（Day170结算。共鸣器到手追踪者交付，维持65%。）
@@ -63,13 +63,13 @@
 - ✅ - trace_anon：100%（Day94结算。锁定：割指、收铜箍皮、清空布罗摊、派推车回收的是同一人——代称「断指」，真名残存「叁」字；追踪者忆起老库信标工坊三年前废止时最后一任监工姓「叁」，老工人背后叫「叁先生」，管的正是器具移交。匿名者本人锁定。99%→100%完成！）
 ✅ - seal_collapse_investigation：100%（Day82结算。封印自愈确认，纹路完全消退完全愈合确认！100%完成！）
 - resonance_array_upgrade：100%（Day86结算。完整共振测试通过，可逐步恢复标准强度。98%→100%——目标完成！）
-- armory_key_register_check：97%（Day142结算（12-12夜）。今日此线无新进展，维持原判（97%））
+- armory_key_register_check：97%（Day144结算（12-14夜）。今日此线无新进展，维持原判（97%））
 
-- copper_weight_lie_trace：15%（Day142结算（12-12夜）。今日此线无新进展，维持原判（15%））
-- single_vertical_mark_signer：75%（Day142结算（12-12夜）。今日此线无新进展，维持原判（75%））
-- second_draws_charts：96%（Day142结算（12-12夜）。今日此线无新进展，维持原判（96%））
-- soup_stall_knowledge_trace：42%（Day142结算（12-12夜）。今日此线无新进展，维持原判（42%））
-- green_bait_waiter_trace：21%（Day142结算（12-12夜）。今日此线无新进展，维持原判（21%））
+- copper_weight_lie_trace：15%（Day144结算（12-14夜）。今日此线无新进展，维持原判（15%））
+- single_vertical_mark_signer：75%（Day144结算（12-14夜）。今日此线无新进展，维持原判（75%））
+- second_draws_charts：96%（Day144结算（12-14夜）。今日此线无新进展，维持原判（96%））
+- soup_stall_knowledge_trace：42%（Day144结算（12-14夜）。今日此线无新进展，维持原判（42%））
+- green_bait_waiter_trace：21%（Day144结算（12-14夜）。今日此线无新进展，维持原判（21%））
 
 ## 已完成里程碑
 - ✅ C级晋升（2026-04）
@@ -151,185 +151,193 @@
 
 - core_array_exploration：0%（Day137结算。新目标：核心阵列内部探索。）
 - splinter_betrayal_watch：0%（Day137结算。新目标：分裂派动向监视。）
-- san_xiansheng_motive_check：23%（Day142结算（12-12夜）。今日此线无新进展，维持原判（23%））
-- monthly_iron_bag_line：94%（Day142结算（12-12夜）。今日此线无新进展，维持原判（94%））
-- melted_key_remainder_trace：32%（Day142结算（12-12夜）。今日此线无新进展，维持原判（32%））
-- first_day_bag_watch：66%（Day142结算（12-12夜）。今日此线无新进展，维持原判（66%））
+- san_xiansheng_motive_check：23%（Day144结算（12-14夜）。今日此线无新进展，维持原判（23%））
+- monthly_iron_bag_line：94%（Day144结算（12-14夜）。今日此线无新进展，维持原判（94%））
+- melted_key_remainder_trace：32%（Day144结算（12-14夜）。今日此线无新进展，维持原判（32%））
+- first_day_bag_watch：66%（Day144结算（12-14夜）。今日此线无新进展，维持原判（66%））
 - san_xiansheng_trace：100%（Day114结算。带钩一支正式归叁正清本人，「代」是他签的——叁先生线收口（100%））
-- west_gate_broker_trace：79%（Day142结算（12-12夜）。今日此线无新进展，维持原判（79%））
+- west_gate_broker_trace：79%（Day144结算（12-14夜）。今日此线无新进展，维持原判（79%））
 - old_ku_upstream_supplier_trace：100%（Day119结算。源头两路分掉：旧胎模用完即毁、新模无记号量产⇒源头已换形态，本目标收口（100%））
-- old_axe_trace：42%（Day142结算（12-12夜）。今日此线无新进展，维持原判（42%））
+- old_axe_trace：42%（Day144结算（12-14夜）。今日此线无新进展，维持原判（42%））
 - identity_exposure_counter：100%（Day116结算。宫磊点破「他们不是抓你，他们画你……线是最好画的」；过夜点轮换到第二个、旧铺盖留假象、门虚掩不插闩、柴房彻底弃用（100%））
 - child_crystal_connection：100%（Day100结算。突破性：窝底蹭碎的铜绿＋水道铜锈水＋它主动收集铜，三条对上——它不是野生的，来自旧运铜水道某个取料口，窝就在水道边。它认的是人、它认的是铜，两条线并成一条。99%→100%完成！）
-- child_trust_building：99%（Day142结算（12-12夜）。今日此线无新进展，维持原判（99%））
+- child_trust_building：99%（Day144结算（12-14夜）。今日此线无新进展，维持原判（99%））
 - resonance_daily_monitor：100%（Day121结算。星辉石第四天里第一次闪（在砖窑），闪完她把它埋回灰里不追；追踪者定性「闪不是他找到你，是他知道你在找什么了」⇒每日共振监测机制建成并有了判读规则，目标达成。99%→100%）
 - resonance_array_standard_recovery：100%（Day117结算。训练场十二步分三段不同的路走、时辰临时改、话先说半句，三遍收剑剑尖一点不动，右膝十二步半步全程不热；标准强度恢复至此收官（100%））
 - sword_skill_recovery：100%（Day116结算。三遍收剑剑尖一点不动，右膝十二步半步全程不热；变线四句已能重复第二遍——恢复期剑术适应训练收尾（100%））
-- guardian_frequency_warnings：69%（Day142结算（12-12夜）。今日此线无新进展，维持原判（69%））
-- investigation_team_search：29%（Day142结算（12-12夜）。今日此线无新进展，维持原判（29%））
-- seal_healing_trigger：55%（Day142结算（12-12夜）。今日此线无新进展，维持原判（55%））
-- seal_healing_long_term：50%（Day142结算（12-12夜）。今日此线无新进展，维持原判（50%））
-- seal_full_recovery_study：50%（Day142结算（12-12夜）。今日此线无新进展，维持原判（50%））
-- second_signal_user_trace：99%（Day142结算（12-12夜）。今日此线无新进展，维持原判（99%））
-- copper_cuff_owner_trace：99%（Day142结算（12-12夜）。今日此线无新进展，维持原判（99%））
-- return_desk_helper_identity：99%（Day142结算（12-12夜）。今日此线无新进展，维持原判（99%））
+- guardian_frequency_warnings：69%（Day144结算（12-14夜）。今日此线无新进展，维持原判（69%））
+- investigation_team_search：29%（Day144结算（12-14夜）。今日此线无新进展，维持原判（29%））
+- seal_healing_trigger：55%（Day144结算（12-14夜）。今日此线无新进展，维持原判（55%））
+- seal_healing_long_term：50%（Day144结算（12-14夜）。今日此线无新进展，维持原判（50%））
+- seal_full_recovery_study：50%（Day144结算（12-14夜）。今日此线无新进展，维持原判（50%））
+- second_signal_user_trace：99%（Day144结算（12-14夜）。今日此线无新进展，维持原判（99%））
+- copper_cuff_owner_trace：99%（Day144结算（12-14夜）。今日此线无新进展，维持原判（99%））
+- return_desk_helper_identity：99%（Day144结算（12-14夜）。今日此线无新进展，维持原判（99%））
 - old_copper_waterway_probe：100%（Day138结算（12-08夜）。中段旧闸房草上多出一处更宽更长的人形凹、霜塌了一块，凹边一枚带青的白蜡屑；铁闸那侧墙根两道间距约一掌的平行擦痕拖到水道转角⇒箱子从这儿过，她睡的是他们的中转歇脚点，旧闸房当场作废⇒水道探查线闭合，目标达成（100%）。）
-- copper_patina_disappearance：71%（Day142结算（12-12夜）。今日此线无新进展，维持原判（71%））
-- return_log_page_swap_trace：78%（Day142结算（12-12夜）。今日此线无新进展，维持原判（78%））
-- creature_lair_waterway_link：30%（Day142结算（12-12夜）。今日此线无新进展，维持原判（30%））
-- waterway_carrier_trace：60%（Day142结算（12-12夜）。今日此线无新进展，维持原判（60%））
+- copper_patina_disappearance：71%（Day144结算（12-14夜）。今日此线无新进展，维持原判（71%））
+- return_log_page_swap_trace：78%（Day144结算（12-14夜）。今日此线无新进展，维持原判（78%））
+- creature_lair_waterway_link：30%（Day144结算（12-14夜）。今日此线无新进展，维持原判（30%））
+- waterway_carrier_trace：60%（Day144结算（12-14夜）。今日此线无新进展，维持原判（60%））
 
-- san_ji_copper_rust_deal：66%（Day142结算（12-12夜）。今日此线无新进展，维持原判（66%））
-- waterway_timing_chart：48%（Day142结算（12-12夜）。今日此线无新进展，维持原判（48%））
-- amulet_note_source_trace：19%（Day142结算（12-12夜）。今日此线无新进展，维持原判（19%））
-- green_bait_target_trace：36%（Day142结算（12-12夜）。今日此线无新进展，维持原判（36%））
-- notice_countdown_check：71%（Day143结算（12-13夜）。「明日·二次」确认，倒计时落在明天城西肆；壹号的牌被收进秤后匣子，明天还会挂出来，65%→71%）
-- copper_plaque_registry_year：49%（Day142结算（12-12夜）。今日此线无新进展，维持原判（49%））
+- san_ji_copper_rust_deal：66%（Day144结算（12-14夜）。今日此线无新进展，维持原判（66%））
+- waterway_timing_chart：48%（Day144结算（12-14夜）。今日此线无新进展，维持原判（48%））
+- amulet_note_source_trace：19%（Day144结算（12-14夜）。今日此线无新进展，维持原判（19%））
+- green_bait_target_trace：36%（Day144结算（12-14夜）。今日此线无新进展，维持原判（36%））
+- notice_countdown_check：78%（Day144结算（12-14夜）。二次叫号完成：牌昨日未销号⇒今日照挂；城西肆册子上已写「壹号·伍·手二·城西·肆·十四日·到」（到场已录、纹未得）；那孩子昨夜从北门回来并从匣底偷走自己那块牌⇒城西匣中少一块、册上多一洞⇒他们明日要重排所有号。71%→78%）
+- copper_plaque_registry_year：49%（Day144结算（12-14夜）。今日此线无新进展，维持原判（49%））
 - hiding_place_migration_check：100%（Day126结算。柴房当天作废（锅底一圈绿膜＝她睡的地方就是他们配绿的地方）→第六次改点到城南渡口废船棚：没有铺、没有形状、潮、冰在夜里一格一格地裂；离第五家只两条街，近也危险（98%→100%））
-- copy_of_vertical_mark_trace：81%（Day142结算（12-12夜）。今日此线无新进展，维持原判（81%））
+- copy_of_vertical_mark_trace：81%（Day144结算（12-14夜）。今日此线无新进展，维持原判（81%））
 - identity_substitution_risk：100%（Day130结算。「代」字从秤房代称栏搬到掌形牌背上，旧秤房门槛那个被凿开的圆口今天被红蜡描了一遍、门槛外多出第三双脚印⇒钩子被涂成他们的颜色，替身已从墙上走下来（95%→100%））
 - evidence_seal_discipline：100%（Day136结算（12-06夜）。最后一片记「壹」砣的纸当面烧掉、记号改刻在护身符背面；追踪者定调「载体不能只有一个——刀上一个、护身符上一个、人脑里一个」⇒ 证物与记号的载体纪律正式成条。99%→100%）
-- paper_issuer_trace：35%（Day142结算（12-12夜）。今日此线无新进展，维持原判（35%））
-- second_unhooked_signer_trace：76%（Day142结算（12-12夜）。今日此线无新进展，维持原判（76%））
-- batch307_no1_plate_trace：65%（Day142结算（12-12夜）。今日此线无新进展，维持原判（65%））
-- ledger_graft_execution_trace：75%（Day142结算（12-12夜）。今日此线无新进展，维持原判（75%））
-- third_party_ledger_page_check：39%（Day142结算（12-12夜）。今日此线无新进展，维持原判（39%））
-- hooked_vertical_signer_trace：58%（Day142结算（12-12夜）。今日此线无新进展，维持原判（58%））
-- copper_scrub_cuprum_line：66%（Day142结算（12-12夜）。今日此线无新进展，维持原判（66%））
-- beast_hair_and_swapped_floor_trace：37%（Day142结算（12-12夜）。今日此线无新进展，维持原判（37%））
-- middleman_offer_trace：52%（Day142结算（12-12夜）。今日此线无新进展，维持原判（52%））
-- woodshed_intruder_count：49%（Day142结算（12-12夜）。今日此线无新进展，维持原判（49%））
-- notice_final_day_copy_trace：31%（Day142结算（12-12夜）。今日此线无新进展，维持原判（31%））
-- waterway_third_house_receiver_trace：15%（Day142结算（12-12夜）。今日此线无新进展，维持原判（15%））
-- void_ledger_signer_uniqueness_check：14%（Day142结算（12-12夜）。今日此线无新进展，维持原判（14%））
-- yu_signer_old_ledger_trace：22%（Day142结算（12-12夜）。今日此线无新进展，维持原判（22%））
-- three_toed_coppersmith_trace：80%（Day142结算（12-12夜）。今日此线无新进展，维持原判（80%））
-- copper_patina_on_hand_trace：69%（Day142结算（12-12夜）。今日此线无新进展，维持原判（69%））
-- one_sheet_many_safes：63%（Day142结算（12-12夜）。今日此线无新进展，维持原判（63%））
+- paper_issuer_trace：35%（Day144结算（12-14夜）。今日此线无新进展，维持原判（35%））
+- second_unhooked_signer_trace：76%（Day144结算（12-14夜）。今日此线无新进展，维持原判（76%））
+- batch307_no1_plate_trace：65%（Day144结算（12-14夜）。今日此线无新进展，维持原判（65%））
+- ledger_graft_execution_trace：75%（Day144结算（12-14夜）。今日此线无新进展，维持原判（75%））
+- third_party_ledger_page_check：39%（Day144结算（12-14夜）。今日此线无新进展，维持原判（39%））
+- hooked_vertical_signer_trace：58%（Day144结算（12-14夜）。今日此线无新进展，维持原判（58%））
+- copper_scrub_cuprum_line：66%（Day144结算（12-14夜）。今日此线无新进展，维持原判（66%））
+- beast_hair_and_swapped_floor_trace：37%（Day144结算（12-14夜）。今日此线无新进展，维持原判（37%））
+- middleman_offer_trace：52%（Day144结算（12-14夜）。今日此线无新进展，维持原判（52%））
+- woodshed_intruder_count：49%（Day144结算（12-14夜）。今日此线无新进展，维持原判（49%））
+- notice_final_day_copy_trace：31%（Day144结算（12-14夜）。今日此线无新进展，维持原判（31%））
+- waterway_third_house_receiver_trace：15%（Day144结算（12-14夜）。今日此线无新进展，维持原判（15%））
+- void_ledger_signer_uniqueness_check：14%（Day144结算（12-14夜）。今日此线无新进展，维持原判（14%））
+- yu_signer_old_ledger_trace：22%（Day144结算（12-14夜）。今日此线无新进展，维持原判（22%））
+- three_toed_coppersmith_trace：80%（Day144结算（12-14夜）。今日此线无新进展，维持原判（80%））
+- copper_patina_on_hand_trace：69%（Day144结算（12-14夜）。今日此线无新进展，维持原判（69%））
+- one_sheet_many_safes：67%（Day145结算（12-14夜）。医棚老修女隔着帘子认不出她（她今天用的是卖炭壳），门缝只塞出纸条、连吃的都没有⇒「做很多个安全的人」有了实景：换壳的代价是连熟人那扇门都进不去，63%→67%）
 
-- investigation_team_search：29%（Day142结算（12-12夜）。今日此线无新进展，维持原判（29%））
+- investigation_team_search：29%（Day144结算（12-14夜）。今日此线无新进展，维持原判（29%））
 - resonance_daily_monitor：100%（Day121结算。星辉石第四天里第一次闪（在砖窑），闪完她把它埋回灰里不追；追踪者定性「闪不是他找到你，是他知道你在找什么了」⇒每日共振监测机制建成并有了判读规则，目标达成。99%→100%）
-- seal_healing_trigger：55%（Day142结算（12-12夜）。今日此线无新进展，维持原判（55%））
-- seal_healing_long_term：50%（Day142结算（12-12夜）。今日此线无新进展，维持原判（50%））
-- guardian_frequency_warnings：69%（Day142结算（12-12夜）。今日此线无新进展，维持原判（69%））
-- seal_full_recovery_study：50%（Day142结算（12-12夜）。今日此线无新进展，维持原判（50%））
-- child_trust_building：99%（Day142结算（12-12夜）。今日此线无新进展，维持原判（99%））
-- second_signal_user_trace：99%（Day142结算（12-12夜）。今日此线无新进展，维持原判（99%））
-- copper_cuff_owner_trace：99%（Day142结算（12-12夜）。今日此线无新进展，维持原判（99%））
+- seal_healing_trigger：55%（Day144结算（12-14夜）。今日此线无新进展，维持原判（55%））
+- seal_healing_long_term：50%（Day144结算（12-14夜）。今日此线无新进展，维持原判（50%））
+- guardian_frequency_warnings：69%（Day144结算（12-14夜）。今日此线无新进展，维持原判（69%））
+- seal_full_recovery_study：50%（Day144结算（12-14夜）。今日此线无新进展，维持原判（50%））
+- child_trust_building：99%（Day144结算（12-14夜）。今日此线无新进展，维持原判（99%））
+- second_signal_user_trace：99%（Day144结算（12-14夜）。今日此线无新进展，维持原判（99%））
+- copper_cuff_owner_trace：99%（Day144结算（12-14夜）。今日此线无新进展，维持原判（99%））
 - old_ku_upstream_supplier_trace：100%（Day119结算。源头两路分掉：旧胎模用完即毁、新模无记号量产⇒源头已换形态，本目标收口（100%））
-- west_gate_broker_trace：79%（Day142结算（12-12夜）。今日此线无新进展，维持原判（79%））
-- old_axe_trace：42%（Day142结算（12-12夜）。今日此线无新进展，维持原判（42%））
-- armory_key_register_check：97%（Day142结算（12-12夜）。今日此线无新进展，维持原判（97%））
-- san_xiansheng_motive_check：23%（Day142结算（12-12夜）。今日此线无新进展，维持原判（23%））
-- monthly_iron_bag_line：94%（Day142结算（12-12夜）。今日此线无新进展，维持原判（94%））
-- melted_key_remainder_trace：32%（Day142结算（12-12夜）。今日此线无新进展，维持原判（32%））
-- first_day_bag_watch：66%（Day142结算（12-12夜）。今日此线无新进展，维持原判（66%））
-- return_log_page_swap_trace：78%（Day142结算（12-12夜）。今日此线无新进展，维持原判（78%））
-- return_desk_helper_identity：99%（Day142结算（12-12夜）。今日此线无新进展，维持原判（99%））
+- west_gate_broker_trace：79%（Day144结算（12-14夜）。今日此线无新进展，维持原判（79%））
+- old_axe_trace：42%（Day144结算（12-14夜）。今日此线无新进展，维持原判（42%））
+- armory_key_register_check：97%（Day144结算（12-14夜）。今日此线无新进展，维持原判（97%））
+- san_xiansheng_motive_check：23%（Day144结算（12-14夜）。今日此线无新进展，维持原判（23%））
+- monthly_iron_bag_line：94%（Day144结算（12-14夜）。今日此线无新进展，维持原判（94%））
+- melted_key_remainder_trace：32%（Day144结算（12-14夜）。今日此线无新进展，维持原判（32%））
+- first_day_bag_watch：66%（Day144结算（12-14夜）。今日此线无新进展，维持原判（66%））
+- return_log_page_swap_trace：78%（Day144结算（12-14夜）。今日此线无新进展，维持原判（78%））
+- return_desk_helper_identity：99%（Day144结算（12-14夜）。今日此线无新进展，维持原判（99%））
 - old_copper_waterway_probe：100%（Day138结算（12-08夜）。中段旧闸房草上多出一处更宽更长的人形凹、霜塌了一块，凹边一枚带青的白蜡屑；铁闸那侧墙根两道间距约一掌的平行擦痕拖到水道转角⇒箱子从这儿过，她睡的是他们的中转歇脚点，旧闸房当场作废⇒水道探查线闭合，目标达成（100%）。）
-- copper_patina_disappearance：71%（Day142结算（12-12夜）。今日此线无新进展，维持原判（71%））
-- creature_lair_waterway_link：30%（Day142结算（12-12夜）。今日此线无新进展，维持原判（30%））
-- waterway_carrier_trace：60%（Day142结算（12-12夜）。今日此线无新进展，维持原判（60%））
-- san_ji_copper_rust_deal：66%（Day142结算（12-12夜）。今日此线无新进展，维持原判（66%））
-- waterway_timing_chart：48%（Day142结算（12-12夜）。今日此线无新进展，维持原判（48%））
-- amulet_note_source_trace：19%（Day142结算（12-12夜）。今日此线无新进展，维持原判（19%））
-- green_bait_target_trace：36%（Day142结算（12-12夜）。今日此线无新进展，维持原判（36%））
-- copper_weight_lie_trace：15%（Day142结算（12-12夜）。今日此线无新进展，维持原判（15%））
-- single_vertical_mark_signer：75%（Day142结算（12-12夜）。今日此线无新进展，维持原判（75%））
-- second_draws_charts：96%（Day142结算（12-12夜）。今日此线无新进展，维持原判（96%））
-- soup_stall_knowledge_trace：42%（Day142结算（12-12夜）。今日此线无新进展，维持原判（42%））
-- green_bait_waiter_trace：21%（Day142结算（12-12夜）。今日此线无新进展，维持原判（21%））
-- notice_countdown_check：71%（Day143结算（12-13夜）。「明日·二次」确认，倒计时落在明天城西肆；壹号的牌被收进秤后匣子，明天还会挂出来，65%→71%）
-- copper_plaque_registry_year：49%（Day142结算（12-12夜）。今日此线无新进展，维持原判（49%））
+- copper_patina_disappearance：71%（Day144结算（12-14夜）。今日此线无新进展，维持原判（71%））
+- creature_lair_waterway_link：30%（Day144结算（12-14夜）。今日此线无新进展，维持原判（30%））
+- waterway_carrier_trace：60%（Day144结算（12-14夜）。今日此线无新进展，维持原判（60%））
+- san_ji_copper_rust_deal：66%（Day144结算（12-14夜）。今日此线无新进展，维持原判（66%））
+- waterway_timing_chart：48%（Day144结算（12-14夜）。今日此线无新进展，维持原判（48%））
+- amulet_note_source_trace：19%（Day144结算（12-14夜）。今日此线无新进展，维持原判（19%））
+- green_bait_target_trace：36%（Day144结算（12-14夜）。今日此线无新进展，维持原判（36%））
+- copper_weight_lie_trace：15%（Day144结算（12-14夜）。今日此线无新进展，维持原判（15%））
+- single_vertical_mark_signer：75%（Day144结算（12-14夜）。今日此线无新进展，维持原判（75%））
+- second_draws_charts：96%（Day144结算（12-14夜）。今日此线无新进展，维持原判（96%））
+- soup_stall_knowledge_trace：42%（Day144结算（12-14夜）。今日此线无新进展，维持原判（42%））
+- green_bait_waiter_trace：21%（Day144结算（12-14夜）。今日此线无新进展，维持原判（21%））
+- notice_countdown_check：78%（Day144结算（12-14夜）。二次叫号完成：牌昨日未销号⇒今日照挂；城西肆册子上已写「壹号·伍·手二·城西·肆·十四日·到」（到场已录、纹未得）；那孩子昨夜从北门回来并从匣底偷走自己那块牌⇒城西匣中少一块、册上多一洞⇒他们明日要重排所有号。71%→78%）
+- copper_plaque_registry_year：49%（Day144结算（12-14夜）。今日此线无新进展，维持原判（49%））
 - hiding_place_migration_check：100%（Day126结算。柴房当天作废（锅底一圈绿膜＝她睡的地方就是他们配绿的地方）→第六次改点到城南渡口废船棚：没有铺、没有形状、潮、冰在夜里一格一格地裂；离第五家只两条街，近也危险（98%→100%））
-- copy_of_vertical_mark_trace：81%（Day142结算（12-12夜）。今日此线无新进展，维持原判（81%））
+- copy_of_vertical_mark_trace：81%（Day144结算（12-14夜）。今日此线无新进展，维持原判（81%））
 - identity_substitution_risk：100%（Day130结算。「代」字从秤房代称栏搬到掌形牌背上，旧秤房门槛那个被凿开的圆口今天被红蜡描了一遍、门槛外多出第三双脚印⇒钩子被涂成他们的颜色，替身已从墙上走下来（95%→100%））
 - evidence_seal_discipline：100%（Day136结算（12-06夜）。最后一片记「壹」砣的纸当面烧掉、记号改刻在护身符背面；追踪者定调「载体不能只有一个——刀上一个、护身符上一个、人脑里一个」⇒ 证物与记号的载体纪律正式成条。99%→100%）
-- batch307_no1_plate_trace：65%（Day142结算（12-12夜）。今日此线无新进展，维持原判（65%））
-- ledger_graft_execution_trace：75%（Day142结算（12-12夜）。今日此线无新进展，维持原判（75%））
-- third_party_ledger_page_check：39%（Day142结算（12-12夜）。今日此线无新进展，维持原判（39%））
-- hooked_vertical_signer_trace：58%（Day142结算（12-12夜）。今日此线无新进展，维持原判（58%））
-- copper_scrub_cuprum_line：66%（Day142结算（12-12夜）。今日此线无新进展，维持原判（66%））
-- paper_issuer_trace：35%（Day142结算（12-12夜）。今日此线无新进展，维持原判（35%））
-- beast_hair_and_swapped_floor_trace：37%（Day142结算（12-12夜）。今日此线无新进展，维持原判（37%））
-- second_unhooked_signer_trace：76%（Day142结算（12-12夜）。今日此线无新进展，维持原判（76%））
-- middleman_offer_trace：52%（Day142结算（12-12夜）。今日此线无新进展，维持原判（52%））
-- woodshed_intruder_count：49%（Day142结算（12-12夜）。今日此线无新进展，维持原判（49%））
-- notice_final_day_copy_trace：31%（Day142结算（12-12夜）。今日此线无新进展，维持原判（31%））
-- waterway_third_house_receiver_trace：15%（Day142结算（12-12夜）。今日此线无新进展，维持原判（15%））
-- void_ledger_signer_uniqueness_check：14%（Day142结算（12-12夜）。今日此线无新进展，维持原判（14%））
-- yu_signer_old_ledger_trace：22%（Day142结算（12-12夜）。今日此线无新进展，维持原判（22%））
-- three_toed_coppersmith_trace：80%（Day142结算（12-12夜）。今日此线无新进展，维持原判（80%））
-- copper_patina_on_hand_trace：69%（Day142结算（12-12夜）。今日此线无新进展，维持原判（69%））
-- one_sheet_many_safes：63%（Day142结算（12-12夜）。今日此线无新进展，维持原判（63%））
+- batch307_no1_plate_trace：65%（Day144结算（12-14夜）。今日此线无新进展，维持原判（65%））
+- ledger_graft_execution_trace：75%（Day144结算（12-14夜）。今日此线无新进展，维持原判（75%））
+- third_party_ledger_page_check：39%（Day144结算（12-14夜）。今日此线无新进展，维持原判（39%））
+- hooked_vertical_signer_trace：58%（Day144结算（12-14夜）。今日此线无新进展，维持原判（58%））
+- copper_scrub_cuprum_line：66%（Day144结算（12-14夜）。今日此线无新进展，维持原判（66%））
+- paper_issuer_trace：35%（Day144结算（12-14夜）。今日此线无新进展，维持原判（35%））
+- beast_hair_and_swapped_floor_trace：37%（Day144结算（12-14夜）。今日此线无新进展，维持原判（37%））
+- second_unhooked_signer_trace：76%（Day144结算（12-14夜）。今日此线无新进展，维持原判（76%））
+- middleman_offer_trace：52%（Day144结算（12-14夜）。今日此线无新进展，维持原判（52%））
+- woodshed_intruder_count：49%（Day144结算（12-14夜）。今日此线无新进展，维持原判（49%））
+- notice_final_day_copy_trace：31%（Day144结算（12-14夜）。今日此线无新进展，维持原判（31%））
+- waterway_third_house_receiver_trace：15%（Day144结算（12-14夜）。今日此线无新进展，维持原判（15%））
+- void_ledger_signer_uniqueness_check：14%（Day144结算（12-14夜）。今日此线无新进展，维持原判（14%））
+- yu_signer_old_ledger_trace：22%（Day144结算（12-14夜）。今日此线无新进展，维持原判（22%））
+- three_toed_coppersmith_trace：80%（Day144结算（12-14夜）。今日此线无新进展，维持原判（80%））
+- copper_patina_on_hand_trace：69%（Day144结算（12-14夜）。今日此线无新进展，维持原判（69%））
+- one_sheet_many_safes：67%（Day145结算（12-14夜）。医棚老修女隔着帘子认不出她（她今天用的是卖炭壳），门缝只塞出纸条、连吃的都没有⇒「做很多个安全的人」有了实景：换壳的代价是连熟人那扇门都进不去，63%→67%）
 - name_on_scale_trace：100%（Day140结算（12-10夜）。今日此线无新进展，维持原判（97%）（97%））
-- anchor_copied_template_trace：50%（Day142结算（12-12夜）。今日此线无新进展，维持原判（50%））
-- fake_scene_hijack_trace：88%（Day142结算（12-12夜）。今日此线无新进展，维持原判（88%））
-- torn_receipt_corner_trace：18%（Day142结算（12-12夜）。今日此线无新进展，维持原判（18%））
-- copper_green_rainless_night：18%（Day142结算（12-12夜）。今日此线无新进展，维持原判（18%））
-- buyer_recruit_offer：19%（Day142结算（12-12夜）。今日此线无新进展，维持原判（19%））
-- nine_molds_rename_line：41%（Day142结算（12-12夜）。今日此线无新进展，维持原判（41%））
+- anchor_copied_template_trace：50%（Day144结算（12-14夜）。今日此线无新进展，维持原判（50%））
+- fake_scene_hijack_trace：90%（Day145结算（12-14夜）。染坊后院土墙内白天也在锤铜、墙上晾一大一小两件棉袄、墙根堆着未修圆的白蜡掌形牌，而城南夜里反常地没有锤声（前三夜都有）⇒作坊夜里不开了，假象场地已被彻底接管成作坊，88%→90%）
+- torn_receipt_corner_trace：18%（Day144结算（12-14夜）。今日此线无新进展，维持原判（18%））
+- copper_green_rainless_night：18%（Day144结算（12-14夜）。今日此线无新进展，维持原判（18%））
+- buyer_recruit_offer：19%（Day144结算（12-14夜）。今日此线无新进展，维持原判（19%））
+- nine_molds_rename_line：41%（Day144结算（12-14夜）。今日此线无新进展，维持原判（41%））
 - unused_gui_column_trace：100%（Day120结算。归栏第三次细读，斜光反侧透出「禾」旁与半个「平」⇒「歸壹入秤」：归栏记的不是去处，是秤号；与收货簿「入·秤」栏同一套记法。归栏之谜收口）
 
-- midnight_scale_deal_name：24%（Day142结算（12-12夜）。今日此线无新进展，维持原判（24%））
+- midnight_scale_deal_name：24%（Day144结算（12-14夜）。今日此线无新进展，维持原判（24%））
 
 
-- feature_leak_filter：96%（Day142结算（12-12夜）。今日此线无新进展，维持原判（96%））
-- scale_house_as_workplace：57%（Day142结算（12-12夜）。今日此线无新进展，维持原判（57%））
-- buyer_fourth_price_name：41%（Day142结算（12-12夜）。今日此线无新进展，维持原判（41%））
-- scene_restoration_making：70%（Day142结算（12-12夜）。今日此线无新进展，维持原判（70%））
+- feature_leak_filter：98%（Day144结算（12-14夜）。医棚门缝纸条：「今早有人来问：一个昨天在城西没应名的年轻女子，右手指甲干净、掌纹干净、十九九岁上下」⇒ 特征已被外包出去（脸换了、手没换）；她今天连医棚都进不去（老修女认不出卖炭壳子的她）。96%→98%）
+- scale_house_as_workplace：57%（Day144结算（12-14夜）。今日此线无新进展，维持原判（57%））
+- buyer_fourth_price_name：41%（Day144结算（12-14夜）。今日此线无新进展，维持原判（41%））
+- scene_restoration_making：70%（Day144结算（12-14夜）。今日此线无新进展，维持原判（70%））
 - copper_mold_mass_production：100%（Day137结算（12-07夜）。Day137结算（12-07夜）。三副模子一夜全不见、铜匠停手、厚账页脚添「肆 · 手二」⇒量产链坐实，他们已经做到第二只手（97%→100%））
-- balance_rod_scale_number_trace：83%（Day142结算（12-12夜）。今日此线无新进展，维持原判（83%））
-- scale_weight_inscription_trace：83%（Day142结算（12-12夜）。今日此线无新进展，维持原判（83%））
-- dai_cheng_signer_trace：93%（Day142结算（12-12夜）。今日此线无新进展，维持原判（93%））
-- dai_counter_old_man_identity：67%（Day142结算（12-12夜）。城西肆今天当班的驼背老人一句「手是死的」也没说，只把牌收进匣子、让改造壳过了秤⇒这人不拦秤，立场成谜，59%→67%）
-- scale_workshop_dai_weight_trace：66%（Day143结算（12-13夜）。匠人街铜匠摊连着第二天空着、灰布上的雪没人扫；门槛白蜡碎屑多出几粒、其中一粒带青⇒城南在做带青的东西；石场砣架上的「陆」被换成无字空砣，57%→66%）
-- dai_scale_number_survey：83%（Day142结算（12-12夜）。今日此线无新进展，维持原判（83%））
-- green_paste_brewer_trace：50%（Day142结算（12-12夜）。今日此线无新进展，维持原判（50%））
-- second_standing_position_trace：78%（Day142结算（12-12夜）。今日此线无新进展，维持原判（78%））
-- fifth_house_bucket_watch：30%（Day142结算（12-12夜）。今日此线无新进展，维持原判（30%））
-- palm_shape_copper_token：88%（Day143结算（12-13夜）。掌形牌当众被摘：代称者捏着「壹号」木牌说「壹号不在」，驼背老人推过匣子收牌，没销号——牌在匣子里，明日还会挂出，85%→88%）
-- fake_rust_recipe_source：72%（Day143结算（12-13夜）。城南门槛白蜡碎屑中一粒带青，指向城南正在熬制带青之物（接缝用青），配方线更近一步，67%→72%）
-- token_pickup_stranger_trace：50%（Day142结算（12-12夜）。那个生面孔第二次来，托来第二只改造壳（腕口整浇无缝、塞铜丝、掌纹刻深一倍）⇒他仍在按批交货，45%→50%）
-- folded_paper_writer_trace：38%（Day143结算（12-13夜）。石场台面对折纸「城西 · 肆 · 明日 · 二次」＝明日二次登记的预告单，仍不知是谁写、为什么写给她看，29%→38%）
-- empty_row_on_roster：44%（Day142结算（12-12夜）。今日此线无新进展，维持原判（44%））
-- wax_supplier_hunchback_trace：41%（Day142结算（12-12夜）。今日此线无新进展，维持原判（41%））
-- fifth_workshop_couple_trace：65%（Day142结算（12-12夜）。今日此线无新进展，维持原判（65%））
-- name_protection_rule：95%（Day142结算（12-12夜）。叫的是「壹号·伍·手二」，不是她的名字⇒名字仍未外泄，但号牌已经贴出来，93%→95%）
-- green_outsider_apprentice：26%（Day142结算（12-12夜）。今日此线无新进展，维持原判（26%））
-- five_house_palm_token_wall：77%（Day142结算（12-12夜）。今日此线无新进展，维持原判（77%））
-- two_shift_dai_weighers：52%（Day142结算（12-12夜）。同一杆肆号秤，两天里当班的人从年轻女子换成驼背老人，壳也由不过变成过⇒两班制被亲眼证实，38%→52%）
-- gate_registry_short_vertical：60%（Day142结算（12-12夜）。今日此线无新进展，维持原判（60%））
-- wax_bucket_carrier：19%（Day142结算（12-12夜）。今日此线无新进展，维持原判（19%））
-- hunchback_wax_middleman：39%（Day142结算（12-12夜）。今日此线无新进展，维持原判（39%））
-- town_crier_shadow_stranger：69%（Day142结算（12-12夜）。今日此线无新进展，维持原判（69%））
-- identity_forged_by_hand：86%（Day142结算（12-12夜）。今日此线无新进展，维持原判（86%））
-- fifth_house_side_door_woman：16%（Day142结算（12-12夜）。今日此线无新进展，维持原判（16%））
-- mark_erased_by_hand：26%（Day142结算（12-12夜）。今日此线无新进展，维持原判（26%））
-- temple_footprint_owner_trace：27%（Day142结算（12-12夜）。今日此线无新进展，维持原判（27%））
-- gate_pass_by_row：66%（Day142结算（12-12夜）。今日此线无新进展，维持原判（66%））
+- balance_rod_scale_number_trace：83%（Day144结算（12-14夜）。今日此线无新进展，维持原判（83%））
+- scale_weight_inscription_trace：83%（Day144结算（12-14夜）。今日此线无新进展，维持原判（83%））
+- dai_cheng_signer_trace：93%（Day144结算（12-14夜）。今日此线无新进展，维持原判（93%））
+- dai_counter_old_man_identity：70%（Day145结算（12-14夜）。代称者今日换班：城西肆当班的是姜家那双手，驼背老人今日不出现，第四班浮出水面⇒代称者至少三班，67%→70%）
+- scale_workshop_dai_weight_trace：66%（Day144结算（12-14夜）。匠人街铜匠摊连着第二天空着、灰布上的雪没人扫；门槛白蜡碎屑多出几粒、其中一粒带青⇒城南在做带青的东西；石场砣架上的「陆」被换成无字空砣，57%→66%）
+- dai_scale_number_survey：83%（Day144结算（12-14夜）。今日此线无新进展，维持原判（83%））
+- green_paste_brewer_trace：50%（Day144结算（12-14夜）。今日此线无新进展，维持原判（50%））
+- second_standing_position_trace：82%（Day145结算（12-14夜）。城西肆秤后今天坐的不再是驼背老人，而是她自己接好的那只蜡手⇒秤后那个位置已给了「她的替身」，另一个站位留给谁开始变窄，78%→82%）
+- fifth_house_bucket_watch：30%（Day144结算（12-14夜）。今日此线无新进展，维持原判（30%））
+- palm_shape_copper_token：92%（Day145结算（12-14夜）。城南墙根一摞未修圆的白蜡掌形牌待封⇒掌形牌在批量成型（登记凭证＋量产凭证两条），认领者与用途仍未落地，88%→92%）
+- fake_rust_recipe_source：72%（Day144结算（12-14夜）。城南门槛白蜡碎屑中一粒带青，指向城南正在熬制带青之物（接缝用青），配方线更近一步，67%→72%）
+- token_pickup_stranger_trace：50%（Day144结算（12-14夜）。今日此线无新进展，维持原判（50%））
+- folded_paper_writer_trace：38%（Day144结算（12-14夜）。石场台面对折纸「城西 · 肆 · 明日 · 二次」＝明日二次登记的预告单，仍不知是谁写、为什么写给她看，29%→38%）
+- empty_row_on_roster：44%（Day144结算（12-14夜）。今日此线无新进展，维持原判（44%））
+- wax_supplier_hunchback_trace：41%（Day144结算（12-14夜）。今日此线无新进展，维持原判（41%））
+- fifth_workshop_couple_trace：65%（Day144结算（12-14夜）。今日此线无新进展，维持原判（65%））
+- name_protection_rule：98%（Day145结算（12-14夜）。她当着二十几双眼睛应了一声「到」⇒册子上从此有她这一行「壹号·伍·手二·城西·肆·十四日·到」；名字、到场、脸（背炭筐的姑娘）都进了他们的册子，唯独缺她的纹⇒守名字这一条已被破一半，接下来要让「号」与「人」永远对不上，96%→98%）
+- green_outsider_apprentice：26%（Day144结算（12-14夜）。今日此线无新进展，维持原判（26%））
+- five_house_palm_token_wall：77%（Day144结算（12-14夜）。今日此线无新进展，维持原判（77%））
+- two_shift_dai_weighers：60%（Day144结算（12-14夜）。今日此线无新进展，维持原判（60%））
+- gate_registry_short_vertical：60%（Day144结算（12-14夜）。今日此线无新进展，维持原判（60%））
+- wax_bucket_carrier：19%（Day144结算（12-14夜）。今日此线无新进展，维持原判（19%））
+- hunchback_wax_middleman：39%（Day144结算（12-14夜）。今日此线无新进展，维持原判（39%））
+- town_crier_shadow_stranger：69%（Day144结算（12-14夜）。今日此线无新进展，维持原判（69%））
+- identity_forged_by_hand：90%（Day145结算（12-14夜）。卖炭姑娘这层壳今天下午已还（城南卖炭老汉当面问她「你今天不去城西了？」）⇒借来的壳子要自己还这条正在落地；壳还了、人还在册子上⇒下一步要做第三张脸和「很多个背炭筐的人」，86%→90%）
+- fifth_house_side_door_woman：16%（Day144结算（12-14夜）。今日此线无新进展，维持原判（16%））
+- mark_erased_by_hand：26%（Day144结算（12-14夜）。今日此线无新进展，维持原判（26%））
+- temple_footprint_owner_trace：27%（Day144结算（12-14夜）。今日此线无新进展，维持原判（27%））
+- gate_pass_by_row：66%（Day144结算（12-14夜）。今日此线无新进展，维持原判（66%））
 - north_gate_stone_scale：100%（Day142结算（12-12夜）。石场开工：砣架底压新刻「陆」（下一批砣先备着）、她自己的空铜掌模上台面、厚账第一格落实⇒本线收束，95%→100%）
-- third_wax_line_red：60%（Day142结算（12-12夜）。今日此线无新进展，维持原判（60%））
-- cui_family_outside_line：39%（Day142结算（12-12夜）。今日此线无新进展，维持原判（39%））
+- third_wax_line_red：60%（Day144结算（12-14夜）。今日此线无新进展，维持原判（60%））
+- cui_family_outside_line：39%（Day144结算（12-14夜）。今日此线无新进展，维持原判（39%））
 
-- palm_token_back_wax_seal：79%（Day143结算（12-13夜）。白蜡封边＝登记凭证实锤：姜家队伍按完掌才给牌，姜家墙上另钉未封蜡掌形牌；城西肆代称者摘下的正是「壹号·伍·手二」那块白蜡封边牌，收进匣子不销号，72%→79%）
-- cui_family_token_fate：28%（Day142结算（12-12夜）。今日此线无新进展，维持原判（28%））
-- foot_line_new_hand_trace：87%（Day143结算（12-13夜）。那孩子天没亮自己来过医棚（解开手上的布、问「壹号是谁」）、把旧右手手套留在脚行秤架上、小号空掌模不见了，人往城西去了⇒他不是被叫的，是自己去的，78%→87%）
-- foot_line_first_weighing_trace：48%（Day143结算（12-13夜）。他自己把右手放上秤盘、铜牌压上、验纹过了，牌收进匣子，被人带往北门，过街时第三次回头看南边⇒他以为先按了壹号就不用按，白挡一次，39%→48%）
-- fake_footprint_deception_trace：29%（Day142结算（12-12夜）。今日此线无新进展，维持原判（29%））
-- palmprint_sample_trace：37%（Day142结算（12-12夜）。今日此线无新进展，维持原判（37%））
-- sweat_grease_second_formula_trace：38%（Day142结算（12-12夜）。今日此线无新进展，维持原判（38%））
-- dyehouse_back_path_trace：49%（Day143结算（12-13夜）。城南染坊后院土墙内传出匀匀锤铜声＝凌晨那三声锤铜就在墙里头，作坊搬进城南内部；她的塌草棚被翻过（芦苇掀在一边、棚柱下多一撮白蜡碎屑）、墙上晾着一件新棉袄，38%→49%）
-- copy_of_palmprint_threat：63%（Day142结算（12-12夜）。壳的掌纹刻深一倍、五指可一根根分开⇒纹路级替身工艺又进一格，铜丝骨架取代腕口接缝，58%→63%）
-- multi_carrier_cross_check：27%（Day142结算（12-12夜）。今日此线无新进展，维持原判（27%））
-- wushi_shouyi_identity：88%（Day143结算（12-13夜）。她的号是石场直接写上去的后补号（伍·手二·城西·肆），她没排过姜家、没按过平板、没领过牌⇒她有叫号牌没有登记牌，不是登记人，只是被叫到场的人，82%→88%）
-- wrist_seam_trace：80%（Day142结算（12-12夜）。他们把壳的腕口从「一圈接缝」改成整浇一体⇒旧接缝这个弱处被抹掉，77%→80%）
-- wrist_mark_leak_trace：52%（Day142结算（12-12夜）。今日此线无新进展，维持原判（52%））
-- shell_fades_by_water_and_time：26%（Day142结算（12-12夜）。今日此线无新进展，维持原判（26%））
-- roof_route_map_snow_day：32%（Day142结算（12-12夜）。今日此线无新进展，维持原判（32%））
-- tangwu_half_token_trace：18%（Day142结算（12-12夜）。今日此线无新进展，维持原判（18%））
-- bai_zi_notice_and_unsealed_token：64%（Day143结算（12-13夜）。姜家登记台实锤：门口多一张矮桌、一块平板、一双白布套手，队伍二十来人挨个把右手按上平板、按完才领白蜡封边掌形牌⇒街上「只验纹不按掌」是假的，白蜡登记是两道关（姜家按手领牌＋城西肆验纹叫号），55%→64%）
+- palm_token_back_wax_seal：84%（Day144结算（12-14夜）。姜家今日撤按手关（只验牌不按手、墙上掌形牌只剩空钉孔），货棚箱面蜡拓已消失，墙根出现一摞未修圆的白蜡掌形牌（批量待封）⇒ 白蜡牌＝登记凭证＋量产凭证两条。79%→84%）
+- cui_family_token_fate：28%（Day144结算（12-14夜）。今日此线无新进展，维持原判（28%））
+- foot_line_new_hand_trace：87%（Day144结算（12-14夜）。那孩子天没亮自己来过医棚（解开手上的布、问「壹号是谁」）、把旧右手手套留在脚行秤架上、小号空掌模不见了，人往城西去了⇒他不是被叫的，是自己去的，78%→87%）
+- foot_line_first_weighing_trace：55%（Day144结算（12-14夜）。他昨夜从北门自己回来（医棚半夜敲门、解开布说「我按了」、手在抖）；脚行秤架上换成两副新手套（大、小两副），他取走旧手套，并从城西肆匣底摸走了自己那块已验过纹的牌⇒ 匣中少一块、册上多一洞。48%→55%）
+- fake_footprint_deception_trace：29%（Day144结算（12-14夜）。今日此线无新进展，维持原判（29%））
+- palmprint_sample_trace：37%（Day144结算（12-14夜）。今日此线无新进展，维持原判（37%））
+- sweat_grease_second_formula_trace：38%（Day144结算（12-14夜）。今日此线无新进展，维持原判（38%））
+- dyehouse_back_path_trace：55%（Day144结算（12-14夜）。城南染坊后院土墙内白天也锤铜（昨晚无锤声⇒班次已换）；墙上晾着两大一小两件棉袄（小的是孩子尺寸），墙根一摞未修圆的白蜡掌形牌 ⇒ 城南在造两个她。49%→55%）
+- copy_of_palmprint_threat：73%（Day145结算（12-14夜）。城南染坊墙根一摞没修圆的白蜡掌形牌⇒壳子已开工但纹路未上；一大一小两件棉袄⇒他们在做两个人（照她、照那孩子）⇒威胁从复制纹升级为复制人，70%→73%）
+- multi_carrier_cross_check：31%（Day145结算（12-14夜）。白蜡掌形牌一批未修圆堆在墙根⇒那摞牌就是「按过的假掌形」的实物样本，可作第三处载体核对（刀柄／护身符／人脑 + 假掌形），27%→31%）
+- wushi_shouyi_identity：92%（Day144结算（12-14夜）。秤后之人＝姜家矮桌后那个「套白布套手的人」，今日坐到了城西肆（姜家撤按手关，石场对折纸写「姜家同席」）⇒ 两关合并；他摘下白布套，露出蜡做右手，腕口接缝上有她亲手缝的歪针脚灰线⇒ 其手即第五家柴棚那只接好的蜡手。88%→92%）
+- wrist_seam_trace：86%（Day144结算（12-14夜）。关键落地：城西肆秤后那只手＝第五家柴棚接好的蜡手，腕口接缝上是她亲手缝的歪针脚灰线（与左手腕那道线同一针法）⇒ 她补过的东西开始变成他们的工具。80%→86%）
+- wrist_mark_leak_trace：56%（Day145结算（12-14夜）。城西肆秤后那双手摘下白布套，腕口接缝上正是她亲手缝的歪针脚灰线⇒她补的东西已成他们的工艺标尺，泄位从第三方扩散到「他们用她的针脚当模板」，52%→56%）
+- shell_fades_by_water_and_time：29%（Day145结算（12-14夜）。白蜡掌形牌一批堆在城南墙根、边都没修圆⇒造壳工序被看见：白蜡先成型、封边、最后才按纹⇒她能算出他们的进度，也能算自己的窗口，26%→29%）
+- roof_route_map_snow_day：32%（Day144结算（12-14夜）。今日此线无新进展，维持原判（32%））
+- tangwu_half_token_trace：18%（Day144结算（12-14夜）。今日此线无新进展，维持原判（18%））
+- bai_zi_notice_and_unsealed_token：64%（Day144结算（12-14夜）。姜家登记台实锤：门口多一张矮桌、一块平板、一双白布套手，队伍二十来人挨个把右手按上平板、按完才领白蜡封边掌形牌⇒街上「只验纹不按掌」是假的，白蜡登记是两道关（姜家按手领牌＋城西肆验纹叫号），55%→64%）
 
-- first_number_call_register：28%（Day143结算（12-13夜）。城西肆叫号实况：先叫贰号·伍·手三·幼，那孩子自己把右手放上秤盘、验纹过了、牌收进匣子被带往北；再叫壹号·伍·手二，叫三遍无人应；代称者从后屋出来摘下壹号木牌说「壹号不在」，牌收进匣子但没销号⇒明日二次，15%→28%）
+- first_number_call_register：35%（Day145结算（12-14夜）。三遍快过完时她应了一声「到」⇒她第一次在册子上留下自己的到场记录（十四日·到），壹号仍在第一位、且已不可撤回，28%→35%）
 
-- second_call_shell_choice：0%（Day143结算（12-13夜）。新立目标：明日城西肆二次登记——当众应名、换旧壳子，0%。）
+- second_call_shell_choice：68%（Day144结算（12-14夜）。今日二次登记已执行：用「卖炭姑娘」旧壳（背炭筐·脸上炭灰）到场，城西肆当班换成姜家那双手（两关合流·石场对折纸「姜家同席」）；她应了一声「到」⇒ 当众承认到场，但没有伸手，说出「我的号是北门石场补写的，我没在姜家按过手」；册子上多一行「壹号·伍·手二·城西·肆·十四日·到」。壳子下午已还（城南卖炭老汉问「你今天不去城西了？」）⇒ 明天没有壳，须再做第三张脸，并准备「很多个背炭筐的人」。68%）
+
+- scale_calibration_baseline_trace：35%（Day145结算（12-14夜）。石场砣架连空砣都摘干净，台面换成更薄的一本厚账、第二格被划横，新对折纸写「城西·肆·今日·二次·姜家同席」⇒基准砣「壹」的下落仍无，32%→35%）
+
+- third_numbering_carbon_trace：23%（Day145结算（12-14夜）。格线里留着一段擦不掉的炭线、第二格掌形被划横⇒第三套写法（炭笔「壹」）的痕迹被留进了销格程序里：他们的号不只写、还标，20%→23%）
+
+- **Day145 Lore（12-14夜）**：城西布行门口肆号秤今天当班的不再是驼背老人，是姜家那双手——摘下白布套，腕口接缝上是艾莉亚亲手缝的歪针脚灰线；她当着二十几双眼睛应了一声「到」，册子上从此有了「壹号·伍·手二·城西·肆·十四日·到」；医棚门缝的纸条写着「有人来问：一个昨天在城西没应名的年轻女子，右手指甲干净、掌纹干净，十九九岁上下」；城南染坊后院墙内白天锤铜、墙根堆着一摞没修圆的白蜡掌形牌、墙上晾一大一小两件棉袄；城南夜里没有锤声（前三夜都有）。
+
+- number_renumber_and_many_coal_baskets：0%（Day145结算（12-14夜）。新目标：应对重排号与壳量产，0%）
