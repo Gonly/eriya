@@ -160,7 +160,8 @@
       "北门石场·新锯的阴刻手形薄木片（物证·Day148 新出）",
       "姜家侧墙外·空的小铜锅与墙根一双更小的鞋印（物证·Day148 新出）",
       "脚行秤盘·刻着一只手的凹痕的大阴模（物证·Day148 新出）",
-      "城南门外渡口往东四里·旧石桥桥洞（过夜点·Day148 新出·第三十三次改）"
+      "城南门外渡口往东四里·旧石桥桥洞（过夜点·Day148 新出·第三十三次改）",
+      "城南柒号·手一·瘦高男人（活人应名·Day148 新出·短褐·虎口老茧·按手出汗·领一枚铜牌＋两个铜板）"
     ]
   },
   "daily_schedule": {
@@ -328,7 +329,7 @@
         "started_at": "2026-07-14",
         "task_type": "investigate",
         "description": "追踪调查组失联事件进展",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（29%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（29%）"
       },
       {
         "id": "seal_healing_trigger",
@@ -336,7 +337,7 @@
         "description": "追踪者提到的「封印结构调整期谐振窗口」原理是什么？纹路为何会自行消退？继续调查封印自愈的触发条件。",
         "task_type": "investigate",
         "progress_pct": 55,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（55%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（55%）"
       },
       {
         "id": "seal_healing_long_term",
@@ -344,7 +345,7 @@
         "description": "封印自愈已确认，后续需持续监测愈合进度与结构稳定性，确认纹路完全消退后的封印强度变化。",
         "task_type": "investigate",
         "progress_pct": 50,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（50%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（50%）"
       },
       {
         "id": "guardian_frequency_warnings",
@@ -352,7 +353,7 @@
         "description": "追踪者多次警告外部频率尝试匹配共振频率，星辉石闪光是封印调整的信号——需持续关注共振稳定性，防范外部干扰。",
         "task_type": "investigate",
         "progress_pct": 69,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（69%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（69%）"
       },
       {
         "id": "seal_full_recovery_study",
@@ -360,7 +361,7 @@
         "description": "封印完全愈合，追踪者确认恢复正常输出并可恢复标准强度。需要记录愈合后的参数变化，建立完整档案。",
         "task_type": "investigate",
         "progress_pct": 50,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（50%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（50%）",
         "created_date": "2026-10-16"
       },
       {
@@ -369,7 +370,7 @@
         "description": "小家伙第一次主动肢体接触（碰鞋尖），昨天又在训练场看训练时打瞌睡。继续尝试接近，目标是能让它愿意被抚摸。",
         "task_type": "social",
         "progress_pct": 99,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（99%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（99%）"
       },
       {
         "id": "second_signal_user_trace",
@@ -381,7 +382,7 @@
         "estimated_days": 15,
         "daily_limit": 15,
         "started_at": "2026-10-22",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（99%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（99%）"
       },
       {
         "id": "copper_cuff_owner_trace",
@@ -389,7 +390,7 @@
         "description": "旧磨坊接货人佩戴老库信标工坊专用铜护指、箱底垫与艾莉亚同种粗麻布，需确认其为老库在职工匠还是盗用工具的外人。",
         "task_type": "investigate",
         "progress_pct": 99,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（99%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（99%）"
       },
       {
         "id": "west_gate_broker_trace",
@@ -397,7 +398,7 @@
         "description": "西门外第二个岔路口的收旧货老头布罗，一夜之间摊子被清空、旧铜件被拖走。追查布罗其人、拖痕去向与出城铜件的实际买主。",
         "task_type": "investigate",
         "progress_pct": 79,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（79%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（79%）"
       },
       {
         "id": "old_axe_trace",
@@ -409,7 +410,7 @@
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-10-27",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（42%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（42%）"
       },
       {
         "id": "armory_key_register_check",
@@ -417,7 +418,7 @@
         "description": "按「明路」第一条：查公会器物库房钥匙登记簿，确认登记了几把钥匙、各在谁名下，并比对本会签发记录与叁正清的领用权限。",
         "task_type": "investigate",
         "progress_pct": 97,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（97%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（97%）"
       },
       {
         "id": "san_xiansheng_motive_check",
@@ -429,7 +430,7 @@
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-10-29",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（23%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（23%）"
       },
       {
         "id": "monthly_iron_bag_line",
@@ -441,7 +442,7 @@
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-10-29",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（94%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（94%）"
       },
       {
         "id": "melted_key_remainder_trace",
@@ -449,7 +450,7 @@
         "description": "登记簿册底「三把旧钥熔销于器物库，存底」——作废钥匙并未消失，被熔成铜料存入库房某处；需查明存底位置、形式（块/锭/混料）与经手人，只走账目与登记明路。",
         "task_type": "investigate",
         "progress_pct": 32,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（32%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（32%）"
       },
       {
         "id": "first_day_bag_watch",
@@ -461,7 +462,7 @@
         "estimated_days": 3,
         "daily_limit": 15,
         "started_at": "2026-10-30",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（66%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（66%）"
       },
       {
         "id": "return_log_page_swap_trace",
@@ -473,7 +474,7 @@
         "started_at": "2026-10-31",
         "task_type": "investigate",
         "description": "查明归还簿边栏那几页偏新的纸页是否被整页替换，以及三月十一、三月十七两处同刀刮痕对应的原始记录去了哪里",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（78%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（78%）"
       },
       {
         "id": "return_desk_helper_identity",
@@ -485,7 +486,7 @@
         "estimated_days": 15,
         "daily_limit": 15,
         "started_at": "2026-11-01",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（99%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（99%）"
       },
       {
         "id": "copper_patina_disappearance",
@@ -497,7 +498,7 @@
         "estimated_days": 15,
         "daily_limit": 15,
         "started_at": "2026-11-01",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（71%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（71%）"
       },
       {
         "id": "creature_lair_waterway_link",
@@ -509,7 +510,7 @@
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-11-02",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（30%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（30%）"
       },
       {
         "id": "waterway_carrier_trace",
@@ -521,7 +522,7 @@
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-11-02",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（60%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（60%）"
       },
       {
         "id": "san_ji_copper_rust_deal",
@@ -529,7 +530,7 @@
         "description": "城北料行字号「叁记」初五取铜锈三十斤；来取货的人陶师傅不肯写名字，写了要出事。交割是否发生、谁来取、取多少、运往何处。",
         "task_type": "investigate",
         "progress_pct": 66,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（66%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（66%）",
         "started_day": 101
       },
       {
@@ -538,7 +539,7 @@
         "description": "追踪者定的功课：把水路的时间对出来——初几、几点、谁来、桶往哪走，表自己画，追踪者只复核。为初五交割与后院浇灌锁定时段。",
         "task_type": "investigate",
         "progress_pct": 48,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（48%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（48%）",
         "started_day": 101
       },
       {
@@ -547,7 +548,7 @@
         "description": "护身符是成为B级冒险者时登记配发，铜牌由库房统一制作、用的是老库信标工坊那批旧模子（工坊已废三年，库存还剩一堆）。护身符里那张折了四折的纸条记号两条横一道竖，与包货纸纸角同族；铜牌背面磨出的划痕只有一道竖。同族≠同源——纸条是哪来的、谁放进护身符的、登记是哪一年谁发的。",
         "task_type": "investigate",
         "progress_pct": 19,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（19%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（19%）",
         "started_day": 102
       },
       {
@@ -556,7 +557,7 @@
         "description": "追踪者点破：把城北泡铜的水运回后院、泼在墙根，若那绿不是废料，那就是饵。问题从「谁在泼」转到「泼给谁」——铜绿引什么东西过来？艾莉亚脑中已浮出窝底蹭碎铜绿、主动收集铜的四趾灰白小兽，但她还没说出口。",
         "task_type": "investigate",
         "progress_pct": 36,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（36%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（36%）",
         "started_day": 102
       },
       {
@@ -564,7 +565,7 @@
         "name": "取货条「三十斤」假量与真实运走量追查",
         "description": "布罗说「三十斤……不够」——取货条上写的三十斤可能是给看条子的人看的假数，真实运走量另有数字。须弄清真实量、装的什么、运到哪里。",
         "progress_pct": 15,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（15%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（15%）",
         "task_type": "investigate",
         "started_at": "2026-11-05",
         "started_day": 103,
@@ -577,7 +578,7 @@
         "name": "「一道竖」签名链·同一个人同一套旧器具",
         "description": "告示落款、归还台柜台内侧桌沿、护身符铜牌背面三处各一道竖，同形。须查此人是叁正清、是库房发牌管事、还是另一人；须与「两条横一道竖」那族严格分开。",
         "progress_pct": 75,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（75%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（75%）",
         "task_type": "investigate",
         "started_at": "2026-11-05",
         "started_day": 103,
@@ -590,7 +591,7 @@
         "name": "第二人独立复现机制（表与行踪）",
         "description": "追踪者第五课：表要能被第二个人独立画出来才算数，行踪也要能被第二个人照着重走一遍。已用C级新人独立填表一次，需扩展为常规验证流程，并用于请宫磊口述复现。",
         "progress_pct": 96,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（96%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（96%）",
         "task_type": "investigate",
         "started_at": "2026-11-05",
         "started_day": 103,
@@ -608,7 +609,7 @@
         "estimate": 60,
         "estimated_days": 10,
         "daily_limit": 5,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（42%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（42%）"
       },
       {
         "id": "green_bait_waiter_trace",
@@ -620,7 +621,7 @@
         "estimate": 70,
         "estimated_days": 12,
         "daily_limit": 5,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（21%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（21%）"
       },
       {
         "id": "notice_countdown_check",
@@ -628,7 +629,7 @@
         "description": "初九第一日、十二第三日；持有工坊旧制铜牌者须当日登记造册，逾时视同隐匿。须查实登记造册是否等于免于「按失窃论」，以及逾期的真实后果。",
         "task_type": "investigate",
         "progress_pct": 78,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（78%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（78%）"
       },
       {
         "id": "copper_plaque_registry_year",
@@ -636,7 +637,7 @@
         "description": "登记造册换来抄件，落款一道竖；册子上应能查「谁领过、哪一年领的、原来叫什么」。须走明路查册，不得触碰库房。",
         "task_type": "investigate",
         "progress_pct": 49,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（49%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（49%）"
       },
       {
         "id": "copy_of_vertical_mark_trace",
@@ -649,7 +650,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-10",
         "started_day": 108,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（81%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（81%）"
       },
       {
         "id": "batch307_no1_plate_trace",
@@ -662,7 +663,7 @@
         "started_at": "2026-11-11",
         "started_day": 109,
         "task_type": "investigate",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（65%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（65%）"
       },
       {
         "id": "ledger_graft_execution_trace",
@@ -675,7 +676,7 @@
         "daily_limit": 10,
         "started_at": "2026-11-12",
         "started_day": 110,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（75%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（75%）"
       },
       {
         "id": "third_party_ledger_page_check",
@@ -688,7 +689,7 @@
         "daily_limit": 10,
         "started_at": "2026-11-12",
         "started_day": 110,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（39%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（39%）"
       },
       {
         "id": "hooked_vertical_signer_trace",
@@ -701,7 +702,7 @@
         "daily_limit": 10,
         "started_at": "2026-11-13",
         "started_day": 112,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（58%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（58%）"
       },
       {
         "id": "copper_scrub_cuprum_line",
@@ -714,7 +715,7 @@
         "daily_limit": 10,
         "started_at": "2026-11-14",
         "started_day": 113,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（66%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（66%）"
       },
       {
         "id": "paper_issuer_trace",
@@ -722,7 +723,7 @@
         "description": "查补纸的经手：补纸为公会文书房现成用纸、撕角补上，须查领用笺余纸与经手人，确认闭册当日谁在文书房。",
         "task_type": "investigate",
         "progress_pct": 35,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（35%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（35%）"
       },
       {
         "id": "beast_hair_and_swapped_floor_trace",
@@ -735,7 +736,7 @@
         "daily_limit": 10,
         "started_at": "2026-11-15",
         "started_day": 113,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（37%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（37%）"
       },
       {
         "id": "second_unhooked_signer_trace",
@@ -743,7 +744,7 @@
         "description": "带钩一支已归叁正清；批签栏与告示落款的不带钩手笔属另一人——认得归属却不领用。需查此人是谁、代笔人十二至十四三格空白那几天由谁补记「代」。",
         "task_type": "investigate",
         "progress_pct": 76,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（76%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（76%）",
         "created_date": "2026-11-15",
         "estimate": 80,
         "estimated_days": 15,
@@ -756,7 +757,7 @@
         "description": "宽肩斗笠檐者自报「收货的」，称有人出价买那块带「七」的铜牌残角，并带限期（今日同一时刻要答复）。追踪者定性其为收货的中间人，断言「买主不是偷东西的人，是怕东西被人拿在手里的人」。需借其捎话反钓买主身份，并弄清他为何知道她今早在柴房门口。",
         "task_type": "investigate",
         "progress_pct": 52,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（52%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（52%）"
       },
       {
         "id": "woodshed_intruder_count",
@@ -764,7 +765,7 @@
         "description": "柴房一夜之间被人进过：北墙豁口霜蹭掉一掌宽（看）、门槛外半枚湿鞋印·鞋底横防滑档、门缝铜钉多一圈新划痕、草席半个臀印、脚印从正门走出去。收货人鞋底横档与湿鞋印同型，但臀印与药柜被开不像他的做派。需辨明至少两人还是三人，以及两路入侵路径（豁口 vs 正门）。",
         "task_type": "investigate",
         "progress_pct": 49,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（49%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（49%）"
       },
       {
         "id": "notice_final_day_copy_trace",
@@ -772,7 +773,7 @@
         "description": "公示板「本月用纸领用登记（公示七日）」十一月十七最后一天。须最后抄一次（带钩「叁正清」、批签「文□」、余纸栏逐字），并再请第二人独立复现（归还台女助手只念不拿）；抄件再挪一联到老修女身上，药柜只留空壳。",
         "task_type": "investigate",
         "progress_pct": 31,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（31%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（31%）",
         "created_date": "2026-11-16",
         "created_day": 115,
         "estimate": 40,
@@ -788,7 +789,7 @@
         "progress_pct": 15,
         "created_date": "2026-11-17",
         "created_day": 116,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（15%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（15%）"
       },
       {
         "id": "void_ledger_signer_uniqueness_check",
@@ -798,7 +799,7 @@
         "progress_pct": 14,
         "created_date": "2026-11-17",
         "created_day": 116,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（14%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（14%）"
       },
       {
         "id": "yu_signer_old_ledger_trace",
@@ -811,20 +812,20 @@
         "daily_limit": 15,
         "started_at": "2026-11-18",
         "started_day": 116,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（22%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（22%）"
       },
       {
         "id": "three_toed_coppersmith_trace",
         "name": "缺三指铜匠·老库信标工坊旧工·专接「把旧东西弄干净」的活",
         "description": "工坊台脚那枚菱形格纹鞋印与皮衬三枚铜绿指腹印的主人，可能是城南唯一使用粗齿锉修旧铜器的缺三指铜匠；此人从前在老库信标工坊做工，工坊废止后开了小摊，专接把旧铜器弄干净的活。须只看不碰，并确认与工坊逆向盖痕是否为同一人。",
         "task_type": "investigate",
-        "progress_pct": 85,
+        "progress_pct": 90,
         "estimate": 80,
         "estimated_days": 15,
         "daily_limit": 15,
         "started_at": "2026-11-18",
         "started_day": 116,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（85%）"
+        "recent_progress": "铜匠摊今天没开摊，摊布盖着、炉子冷着，摊边多一块小木牌「一副模，五个铜板」，他昨天那句后面多了半句「做模的只有我」⇒他抱怨完了就抬价，而他们接了这个价。85%→90%"
       },
       {
         "id": "copper_patina_on_hand_trace",
@@ -837,7 +838,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-18",
         "started_day": 116,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（69%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（69%）"
       },
       {
         "id": "one_sheet_many_safes",
@@ -850,7 +851,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-18",
         "started_day": 116,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（76%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（76%）"
       },
       {
         "id": "anchor_copied_template_trace",
@@ -863,7 +864,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-19",
         "started_day": 117,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（50%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（50%）"
       },
       {
         "id": "fake_scene_hijack_trace",
@@ -876,7 +877,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-19",
         "started_day": 117,
-        "recent_progress": "Day147结算（12-17夜）。假象被接管：他们把空炭筐拿走、连她留的三个假坑一起看⇒他们的假象是从她那一只学来的；她自己想到「我留假象，他们学假象，我教了他们一招，而他们有整条流水线」。95%→98%"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（98%）"
       },
       {
         "id": "torn_receipt_corner_trace",
@@ -889,7 +890,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-19",
         "started_day": 117,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（18%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（18%）"
       },
       {
         "id": "copper_green_rainless_night",
@@ -902,7 +903,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-19",
         "started_day": 117,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（18%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（18%）"
       },
       {
         "id": "buyer_recruit_offer",
@@ -915,7 +916,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-19",
         "started_day": 117,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（19%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（19%）"
       },
       {
         "id": "nine_molds_rename_line",
@@ -928,7 +929,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-19",
         "started_day": 117,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（41%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（41%）"
       },
       {
         "id": "feature_leak_filter",
@@ -936,7 +937,7 @@
         "progress_pct": 99,
         "task_type": "investigate",
         "description": "她昨天把「手上有绿」记在老修女那里，今天收货人原样念回⇒泄密的不是人，是记录本身变成了筛子。需清点已外包过的全部特征（绿、伤、旧习惯、走路的样子），并建立「只记事实不记特征」的写法",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（99%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（99%）"
       },
       {
         "id": "scale_house_as_workplace",
@@ -944,15 +945,15 @@
         "progress_pct": 57,
         "task_type": "investigate",
         "description": "城北料行后巷旧秤房：梁上老秤被割绳取走、绳头粘绿色铜屑、门闩内侧多一道新刻横线⇒她的过夜点被当作称铜的秤房使用，且已被写进买主的约见地点",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（57%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（57%）"
       },
       {
         "id": "buyer_fourth_price_name",
         "name": "买主第四次改价·给名字",
-        "progress_pct": 41,
+        "progress_pct": 45,
         "task_type": "investigate",
         "description": "不洗绿、不给身份，改给「收货人的名字」，条件是明夜子时到秤房称一次货⇒去＝上他们的秤、变成账里的人；不去＝名字悬着。中间人第四次未出现，改为留纸条",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（41%）"
+        "recent_progress": "价从「没人肯接」抬到「一副模，五个铜板」，铜匠还加了「做模的只有我」；买方仍然没露面，只是接了价。41%→45%"
       },
       {
         "id": "scene_restoration_making",
@@ -960,7 +961,7 @@
         "progress_pct": 73,
         "task_type": "investigate",
         "description": "棉袄夹层缝被挑开又缝回、线色更浅、针脚从里往外；染坊假象里对方已坐过；木模在量产⇒跟踪／抄／替三条线并成一条",
-        "recent_progress": "Day147结算（12-17夜）。假象复原与「被顶替」三事同源：匠人街后巷温水盆回来了，盆底干净、一层蜡屑没有，盆摆回原位——他们不只是清理，是在还原，把这条巷子变回什么也没发生过；可盆挪过位，位置洗不回去。70%→73%"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（73%）"
       },
       {
         "id": "midnight_scale_deal_name",
@@ -968,7 +969,7 @@
         "description": "买主第四次改价：约她明夜子时到城北料行后巷旧秤房称一次货，代价是「收货人的名字」。那间屋已被对方当秤房用、门闩内侧有刻痕⇒去＝上他们的秤、从查账人变成账里的人，不去＝名字永远悬着，而那个屋一定有人。",
         "task_type": "investigate",
         "progress_pct": 24,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（24%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（24%）"
       },
       {
         "id": "balance_rod_scale_number_trace",
@@ -976,7 +977,7 @@
         "description": "城南匠人街缺三指铜匠架上出现的素木秤杆（杆头包旧铜、无字、杆身一道新刻浅槽＝放秤砣的卡位，铜箍为旧秤拆下），与叁记料行「入·秤」栏里的秤编号（叁号秤/肆号秤/伍号秤，叁号秤归老掌柜亲手称）串查：他们是在造新秤，还是在修一杆旧秤。",
         "task_type": "investigate",
         "progress_pct": 83,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（83%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（83%）"
       },
       {
         "id": "scale_weight_inscription_trace",
@@ -985,7 +986,7 @@
         "task_type": "investigate",
         "progress_pct": 83,
         "started_at": "2026-11-21",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（83%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（83%）"
       },
       {
         "id": "dai_cheng_signer_trace",
@@ -998,7 +999,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-22",
         "started_day": 121,
-        "recent_progress": "Day147结算（12-17夜）。「代称」那一栏：秤后那女子连着第三天当班，今天第一次不落笔（「壹号，今天不算」），并第一次抬头往人堆里扫、扫到她这一处停了半息⇒她昨天替他们写下一行，今天开始找人。97%→99%"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（97%）"
       },
       {
         "id": "dai_counter_old_man_identity",
@@ -1011,20 +1012,20 @@
         "daily_limit": 15,
         "started_at": "2026-11-23",
         "started_day": 122,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（76%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（76%）"
       },
       {
         "id": "scale_workshop_dai_weight_trace",
         "name": "砣背刻「代」·做废砣与被扣面之谜",
         "description": "城南匠人街废料堆三枚做废秤砣：光滑无字、刻「叁」、刻「代」（比「叁」刻得深、单独刻）；当日傍晚刻「代」那枚被人取走、刻「叁」那枚被翻面扣着 ⇒「看」也被记账。需查这枚砣被拿去做什么、刻「代」的号指的是职位还是人、以及砣背三种刻法分别对应哪一杆秤。",
         "task_type": "investigate",
-        "progress_pct": 71,
+        "progress_pct": 75,
         "estimate": 60,
         "estimated_days": 10,
         "daily_limit": 15,
         "started_at": "2026-11-23",
         "started_day": 122,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（71%）"
+        "recent_progress": "砣背刻「代」那条线今天往前挪了一步：秤砣的用途从「定位置」变成「做手」，砣架一天比一天满。71%→75%"
       },
       {
         "id": "dai_scale_number_survey",
@@ -1032,7 +1033,7 @@
         "description": "追踪者今日定调：今天不查人名只查秤——代称栏里还剩哪几杆秤、哪几杆已经废了、壹号秤换到了哪一杆；合法入口＝公会自己册子与街面上的秤号，只看不碰不跟。",
         "task_type": "investigate",
         "progress_pct": 83,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（83%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（83%）",
         "started_at": "2026-11-23",
         "created_day": 122
       },
@@ -1043,7 +1044,7 @@
         "task_type": "investigate",
         "progress_pct": 50,
         "created_date": "2026-11-24",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（50%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（50%）"
       },
       {
         "id": "palm_shape_copper_token",
@@ -1055,80 +1056,73 @@
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-11-25",
-        "recent_progress": "Day147结算（12-17夜）。带青掌形铜牌：那孩子腕上自己带来自己戴的铜掌形牌不见了，换成一枚背面刻「伍」的新铜牌⇒掌形是他自己的，伍是批号，他们把他从人改成批次。95%→98%"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（98%）"
       },
       {
         "id": "fake_rust_recipe_source",
         "name": "假绿配方与熬铜药锅的定位",
         "description": "城南铜器摊主供出假绿配方全套（铜屑、盐、油、一味收敛），但称「如今没人肯接了、必须当天配当天用」，且锅在城南匠人街后头。需定位熬铜药的锅与当日配当日用的接头。",
         "task_type": "investigate",
-        "progress_pct": 76,
+        "progress_pct": 79,
         "estimate": 60,
         "estimated_days": 10,
         "daily_limit": 15,
         "started_at": "2026-11-25",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（76%）"
+        "recent_progress": "温水盆连蜡屑第二次不见，匠人街摊布盖着炉子冷着⇒熬铜药锅的那道工序还在，只是不在摊上。76%→79%"
       },
       {
         "id": "second_standing_position_trace",
         "name": "并排两道线·第二个站位是谁",
         "description": "秤房门槛内侧昨天那道新刻横线旁，今天又添一道，两道并排、间隔一掌宽，追踪者判定「那是两个人站的位置」。须查清另一个站位留给谁、是否就是那只带青的掌形铜牌所代表的那只手。",
         "task_type": "investigate",
-        "progress_pct": 89,
+        "progress_pct": 93,
         "estimate": 70,
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-11-25",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（89%）"
+        "recent_progress": "秤前两道线今天第一次同时站着两种人：壳与活人；活人那条线上的位置，是秤后当场念出来的编号。89%→93%"
       },
       {
         "id": "token_pickup_stranger_trace",
         "name": "认牌生面孔·从哪个门进城与城北去向",
         "progress_pct": 53,
         "description": "木架前取走带青掌形铜牌的生面孔：三十来岁、不穿城南行头、手里一张对折纸，方向城北（叁记料行方向）。查他从哪个门进城、去了城北哪里、他是谁。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（53%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（53%）"
       },
       {
         "id": "folded_paper_writer_trace",
         "name": "那张对折的纸是谁写的·发到谁手里",
         "progress_pct": 38,
         "description": "认牌凭证＝一张对折的纸，与「代」字木牌牌背卡位槽里的班表同形式。查这张纸由谁写、谁发、送到谁手里——「名字不在秤上，在写名字的人手上」。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（38%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（38%）"
       },
       {
         "id": "empty_row_on_roster",
         "name": "班表上那行没有名字的短竖·等的是谁",
-        "progress_pct": 44,
+        "progress_pct": 47,
         "description": "柜台长凳靠背里那张班表上，有一行只有短竖、后面空白。一个位子空着等人填——与门槛内侧并排的两道线、染坊被撤走的假象是同一件事。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（44%）"
+        "recent_progress": "石场厚账第三格今天仍空着，而城西肆已经念出了「陆·手一·城南·柒」——空的那一格与其说是留给谁，不如说是在等一个还没被收的人。44%→47%"
       },
       {
         "id": "wax_supplier_hunchback_trace",
         "name": "年年冬天买蜡的驼背老头·今年为何没来",
         "progress_pct": 45,
         "description": "老修女给的半句：买蜡的是个背驼的老头，量不多但年年冬天都买；今年霜降后第十四天他还没来。他们自己有蜡了，还是老头被弃了。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（45%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（45%）"
       },
       {
         "id": "fifth_workshop_couple_trace",
         "name": "匠人街后头第五家·姓姜的老两口与院内诸人",
-        "progress_pct": 65,
+        "progress_pct": 70,
         "description": "第五家院子：姜姓老两口（熬药也熬蜡）、小铜锅、缺三指的錾刀声、一声压嗓的咳（像驼背老人，未敢认）、灶台上不带青的掌形铜皮试片。查这一院子的人与分工。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（65%）"
-      },
-      {
-        "id": "name_protection_rule",
-        "name": "名字不外泄·手可以被量但名字不能说",
-        "progress_pct": 99,
-        "description": "手的特征已被满城打听（有人来脚行问「手上带青的姑娘」，生面孔没留名）。守住名字本身：被问不答、不慌、不跑——「名字可以被量、被模、被抄、被替，名字不能」。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（99%）"
+        "recent_progress": "姜家婆子一句「昨天有个活人来问，说按了手能领两个铜板」⇒姜家不是只在卖蜡壳，他们接的是活人这一头；屋里那两个人仍未露面。65%→70%"
       },
       {
         "id": "green_outsider_apprentice",
         "name": "打听假绿配方的生手·廿七老匠人聚上会不会接活",
         "progress_pct": 26,
         "description": "铜器摊主透露：前天有人来问铜屑怎么买，要的量够配一锅。老匠人都不肯接假绿的活（沾手留痕），这个生手若接了，配方就落到外人手里。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（26%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（26%）"
       },
       {
         "id": "fifth_house_bucket_watch",
@@ -1136,7 +1130,7 @@
         "description": "追踪者功课：去匠人街后头第五家，看他们几点收锅、谁提桶走——小铜锅底那层还湿着的绿是当日的量，锅一收、桶一走，配绿这一班就算收工；同时记院里进出的是不是只有缺三指与那声压嗓的咳。只看锅不看人。",
         "task_type": "investigate",
         "progress_pct": 30,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（30%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（30%）",
         "estimate": 70,
         "estimated_days": 12,
         "daily_limit": 15,
@@ -1152,7 +1146,7 @@
         "started_at": "2026-11-27",
         "task_type": "investigate",
         "description": "第五家正屋墙上挂着至少七八枚不带青的掌形铜牌。须查清：一共几枚、牌背有没有字、是谁挂的、挂着等谁来领、领走之后去了哪。合法入口＝她已能进去的门与第五家自己的闲话，不碰不取。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（81%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（81%）"
       },
       {
         "id": "two_shift_dai_weighers",
@@ -1164,7 +1158,7 @@
         "started_at": "2026-11-27",
         "task_type": "investigate",
         "description": "第五家院内，驼背老人把一枚掌形铜牌交给城西布行那个年轻女子——两个代称者同框，而她今天不在城西布行当班。须查清：她领了牌去了哪儿、两个班怎么轮、班表上那行空着等的是不是下一班。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（60%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（60%）"
       },
       {
         "id": "gate_registry_short_vertical",
@@ -1176,7 +1170,7 @@
         "started_at": "2026-11-27",
         "task_type": "investigate",
         "description": "西门门房进城登记簿上，昨日午后那一栏的名字栏写的不是名字，是五个短竖，最后一个后面空着；前三天每天午后都有一栏格式一样。须查清：登记簿归谁管、他们用什么名目登记、最后一个空着的短竖是什么、城里给他们登号的是公会内部的人还是别的。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（60%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（60%）"
       },
       {
         "id": "wax_bucket_carrier",
@@ -1188,7 +1182,7 @@
         "started_at": "2026-11-27",
         "task_type": "investigate",
         "description": "追踪者功课：第五家几点收锅、谁提桶走。今天只看到墙根一只带新蜡凉印的空木桶与两声挨得很近的咳。须继续守到收锅那一刻，确认提桶的人、桶去哪、蜡送到谁手上。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（26%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（26%）"
       },
       {
         "id": "hunchback_wax_middleman",
@@ -1200,7 +1194,7 @@
         "started_at": "2026-11-27",
         "task_type": "investigate",
         "description": "那个年年冬天来买蜡的背驼老头，今年霜降后第十五天出现在医棚后院，不是来买蜡，是来问「姜家今年不要蜡了，是不是出了事」。须查清：他从哪儿来、他说的姜家是谁、他问完去了哪儿、他们从去年冬天起要他送的蜡是干什么用的。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（43%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（43%）"
       },
       {
         "id": "town_crier_shadow_stranger",
@@ -1212,7 +1206,7 @@
         "started_at": "2026-11-27",
         "task_type": "investigate",
         "description": "第二次来脚行打听「手上带青的姑娘」的人：个子不高、右耳后一道新伤、左耳缺一小块、背对着她说话、描述里多了掌根的旧烫伤。须查清：他是谁的嘴、他背后的买主是不是城北叁记那边。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（69%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（69%）"
       },
       {
         "id": "identity_forged_by_hand",
@@ -1224,7 +1218,7 @@
         "started_at": "2026-11-27",
         "task_type": "social",
         "description": "她第一次自己给自己找身份（替背驼老头送蜡的姑娘），并用它在汤屋前门台阶边过了一夜。须落地：身份能用几次、什么条件下必须换、姜家是否会去找那个「西头王老头」、这个壳子怎么还回去。宫磊：借来的壳子要自己还。",
-        "recent_progress": "Day147结算（12-17夜）。自己给自己发身份：今天她用自己的脸、背一只空炭筐站在渡口四个背筐的女人中间，在城西肆人堆里站着没有上前⇒这张脸还能用几次，条件开始变紧。95%→97%"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（97%）"
       },
       {
         "id": "fifth_house_side_door_woman",
@@ -1233,7 +1227,7 @@
         "task_type": "investigate",
         "progress_pct": 16,
         "started_at": "2026-11-27",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（16%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（16%）"
       },
       {
         "id": "mark_erased_by_hand",
@@ -1246,7 +1240,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-28",
         "started_day": 128,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（26%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（26%）"
       },
       {
         "id": "gate_pass_by_row",
@@ -1258,7 +1252,7 @@
         "started_at": "2026-11-29",
         "task_type": "investigate",
         "description": "Day129她首次在西门登记簿名字栏写下「过路」两字，不留姓名；那个生面孔在她行末点了一个小点。追踪者定性：「你以为你写的是位子，可他给你点的是号。」须查清：那一行会不会被单独问起、「过路」会不会被当成新的行当记进去、她进城那几趟的壳子行（卖炭姑娘）现在还挂着没有。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（66%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（66%）"
       },
       {
         "id": "third_wax_line_red",
@@ -1270,7 +1264,7 @@
         "started_at": "2026-11-29",
         "task_type": "investigate",
         "description": "城里她见过两种蜡：做模的白蜡（脆）、封桶口的黄蜡（软）。Day129 在城北塌墙后的新翻土上见到暗红蜡渣，崔小丫头给的庙里红蜡头却是又韧又带油、断面发暗的另一种。须查清：城外是谁在熬这种红蜡、它做什么用（做牌？封人？还是别的）、它与带青掌形牌有无关联。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（60%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（60%）"
       },
       {
         "id": "cui_family_outside_line",
@@ -1282,7 +1276,7 @@
         "started_at": "2026-11-29",
         "task_type": "social",
         "description": "猎户崔老三与孙女崔小雀，窝棚在城外北道岔路口。崔老三每天寅时出城送货、嘴严只问过一次她手背上的青；小丫头送她红蜡头与烤干糙米。艾莉亚白天借他的窝棚落脚、晚上仍回破土地庙，怕把猎户卷进去。须维护这条线的同时不让它变成第二个被人拿去问人的壳子。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（39%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（39%）"
       },
       {
         "id": "temple_footprint_owner_trace",
@@ -1290,7 +1284,7 @@
         "description": "破土地庙墙根雪面上多出两行脚印（一进一出），鞋底软、没结霜，在她睡过的那面墙前停过又折出去，出去时往北道去了。查清夜里进庙的是谁、她在庙里留下了什么可被认出的痕迹。",
         "task_type": "investigate",
         "progress_pct": 27,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（27%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（27%）"
       },
       {
         "id": "palm_token_back_wax_seal",
@@ -1302,7 +1296,7 @@
         "daily_limit": 15,
         "started_at": "2026-11-30",
         "created_date": "2026-11-30",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（88%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（88%）",
         "description": "掌形铜牌背面被暗红蜡封住，蜡面上用印子压出字的形状——崔家雪里那枚压出的是「代」。须查清：牌背刻的是什么字、封蜡是遮住字还是把字留形、「代」这一字从城里的册子搬到牌背上意味着什么、第五家墙上那排牌与城外那七枚是不是同一批。只看不取，靠近任何一枚都要先确认它是被人留着的还是自己放下的。"
       },
       {
@@ -1311,15 +1305,15 @@
         "description": "灰斗篷男人扣在崔家雪里的那枚不带青掌形铜牌，背面红蜡压着「代」字，并说「这牌子在这儿一晚，明天就是你家的了」。需查：谁会拾起它、它是否会落进崔家名下、牌背压印与秤房代称栏是不是同一套号。",
         "task_type": "investigate",
         "progress_pct": 28,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（28%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（28%）"
       },
       {
         "id": "foot_line_new_hand_trace",
         "name": "脚行那个生手·他是谁的人·那句「砣背上的字脚行不认」会被谁拿去查",
         "description": "城南脚行卸炭口抬秤的年轻生手，手背有冻疮、不认砣背刻的号；她替他说了一句「这砣背上的字脚行不认」并被记住。追踪者警告：慢的那一步里有人记住了她的脸，须查此人来路、背后是谁、今夜会不会回脚行交话，以及南门登记簿今日多没多出一行。",
         "task_type": "investigate",
-        "progress_pct": 95,
-        "recent_progress": "Day147结算（12-17夜）。脚行那个生手：他今天没上工，秤盘上压着一块新的小木板，右手按在上面按了半个钟头一动没动，左手在袖子里握成拳——他知道；腕上掌形牌换成刻「伍」的新铜牌⇒拓手的台子搬到脚行来了，他们要的是一只模不是一个人。91%→95%"
+        "progress_pct": 98,
+        "recent_progress": "脚行那孩子今天来上工了，右手戴一副新的粗麻手套，秤盘换成更大的阴模，两只手都摊着（昨天左手握拳）⇒他不是被磨服的，是学会了两枚铜板比一双拳头便宜。95%→98%"
       },
       {
         "id": "south_gate_item_name_precedes",
@@ -1331,7 +1325,7 @@
         "started_at": "2026-12-02",
         "task_type": "investigate",
         "description": "南门登记簿多一行「秤·城南脚行」，日期写的是十二月初一——而那杆秤今天才挂上。名目先写、东西后到，说明这套册子能先占位置。须查：城里还有哪些物名在册（炭、布、盐、车、砣）；登记簿上一行名目从写下到落地的间隔规律；「代」这一栏与南门物名登记是不是同一套人经手。合法入口＝只看不取，公文/簿子只能看不能碰。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（36%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（36%）"
       },
       {
         "id": "foot_line_first_weighing_trace",
@@ -1345,12 +1339,12 @@
         "started_at": "2026-12-02",
         "created_date": "2026-12-02",
         "created_day": 132,
-        "recent_progress": "Day147结算（12-17夜）。脚行那杆刻「代」的秤：秤盘上压着一块新木板（边缘是新的，不是姜家那块大的），拓手的活搬到他们借的地方做⇒他们做活的地方就是他们借的地方。62%→65%"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（65%）"
       },
       {
         "id": "scale_calibration_baseline_trace",
         "name": "基准砣「壹」的下落·校准件与包铜箍老秤",
-        "progress_pct": 40,
+        "progress_pct": 44,
         "estimate": 70,
         "estimated_days": 12,
         "daily_limit": 15,
@@ -1359,46 +1353,46 @@
         "created_day": 133,
         "task_type": "investigate",
         "description": "脚行那杆刻「代」的秤今天第一次称的是一枚砣，工头记「壹」⇒他们在给号定重量，「壹」是基准砣。匠人街木架上多出写着「壹」的小木牌，压着带红蜡边的对折纸。须查：基准砣「壹」现在在谁手里、城内那几杆包旧铜箍的老秤（叁/肆/伍/归还原台壹号）是不是校准对象、砣背刻号与砣重是否一一对应。合法入口＝只看不取，只走街面秤与匠人街的闲话。",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（40%）"
+        "recent_progress": "砣架今天挂回第五枚（无字），做手要多用砣（灌模、压模、定分量）⇒砣的用量在涨，基准砣「壹」仍无下落。40%→44%"
       },
       {
         "id": "third_numbering_carbon_trace",
         "name": "第三套号·炭笔写的「壹」与三种读者",
         "description": "第五家门框白木面上用炭笔写的「壹」不是刀刻、不是蜡封——这是第三套写法、给自己人看的号。须查清：写「壹」的是谁的手（是否与刻「柒」、封蜡同一支笔）、侧门框少的第七枚牌去了哪、炭笔这套号是登记「自己人」还是登记「位置」。合法入口＝街面上看得见的门框与册子，只看不取。",
         "task_type": "investigate",
-        "progress_pct": 30,
+        "progress_pct": 35,
         "estimate": 70,
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-12-04",
         "started_day": 134,
-        "recent_progress": "Day147结算（12-17夜）。第三套号·炭笔写的「壹」：第二格用炭笔填掌形，拇指在另一边⇒同一支笔、同一套写法，但他们分不清左右。27%→30%"
+        "recent_progress": "石场第二格那只反的左手今天被炭笔描粗了一圈（描粗是记错不是改错），用的还是同一支炭笔⇒第三套写法进了销格程序后的补记环节。30%→35%"
       },
       {
         "id": "hand_mold_false_patina_trace",
         "name": "假青是后涂的·铜末从她手上流去了哪",
         "description": "掌模上的青被温水化开、底下见铜色⇒那层青是拿细铜末调膏后涂上去的，且味道与她自己手上那层假绿同族⇒他们在用她手上掉下来的渣当原料。须查：铜末从哪条线流到铜匠摊（药柜第七格的牌、医棚后院墙根的绿印、染坊那件被穿走的破口袄、门房手上消掉的蜡渍），以及她的「假锈」是从哪一天开始被人收集的。",
         "task_type": "investigate",
-        "progress_pct": 64,
+        "progress_pct": 69,
         "estimate": 70,
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-12-05",
         "started_day": 135,
-        "recent_progress": "Day147结算（12-17夜）。假青是后涂的：架上那副刻好纹路的掌模（照她右手蜡拓）不见了，多了一副灌了半模蜡的空模，蜡面上一只反的左手，只灌一半就停了⇒他们宁可先做一只反的，也不肯回头。61%→64%"
+        "recent_progress": "匠人街台面上多了一小堆新锯的薄木片——阴刻的一只手⇒他们改做阴模，昨天那只浇反的手今天在模子上修好了，代价是还要再要一次手。64%→69%"
       },
       {
         "id": "sweatless_drug_buyer_trace",
         "name": "「不出汗」的药·谁在买",
         "description": "追踪者定性：他们的手是涂的，涂的东西怕汗⇒他们挑的是**不出汗的人**（孩子、老人、戴手套的）；木架名单上「小六」「驼背」「空」三行即按手挑人⇒下一步他们必然要弄一种**能让手不出汗的药**。须查：城南药铺、货郎、医棚哪一处先出现这种药；买这种药的人自己会露馅（守着手不出汗的人活不下去）。",
         "task_type": "investigate",
-        "progress_pct": 32,
+        "progress_pct": 40,
         "estimate": 70,
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-12-05",
         "started_day": 135,
-        "recent_progress": "Day147结算（12-17夜）。不出汗的药：老修女转述药铺掌柜被第二次问「有没有能让手不出汗的药」；昨天壳当众出汗化开，他们已经知道蜡手为什么坏，他们在治那个坏⇒他们不是在做壳，是在改人。26%→32%（突破）"
+        "recent_progress": "药铺第三次被问不出汗的药，这次是买：七包，给的是铜板；今早来换药的瘦高男人说他在城西肆按了手、手心从昨天起就是干的⇒药抹在活人身上、抹在应名之前。32%→40%（突破）"
       },
       {
         "id": "third_position_empty_slot_trace",
@@ -1411,7 +1405,7 @@
         "daily_limit": 15,
         "started_at": "2026-12-05",
         "started_day": 135,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（46%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（46%）"
       },
       {
         "id": "fake_footprint_deception_trace",
@@ -1422,7 +1416,7 @@
         "created_date": "2026-12-05",
         "started_at": "2026-12-05",
         "started_day": 136,
-        "recent_progress": "Day147结算（12-17夜）。假脚印诱敌：旧驴车宿棚那只被翻正的空炭筐今天不见了，坑上只剩方方的霜印，旁边多了一个不是她的凹（屁股朝北、两道手撑痕）⇒他们昨夜蹲守过，不是搜是蹲；假象只能撑一天半。34%→37%"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（37%）"
       },
       {
         "id": "palmprint_sample_trace",
@@ -1435,33 +1429,33 @@
         "daily_limit": 15,
         "started_at": "2026-12-06",
         "started_day": 136,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（43%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（43%）"
       },
       {
         "id": "sweat_grease_second_formula_trace",
         "name": "收汗药＋发绿膏·第二个配方是谁调的",
         "description": "药铺掌柜口供：宽肩斗笠人问「有没有能让手不出汗的药」又问「抹上去手心会不会发绿」，买了三包麻黄散；柜上有新陶罐装暗褐膏，味与铜匠盆中青绿末同族但更稠。须查这罐膏的成色与铜匠那层水的差（谁调得更像）、调膏地点、以及「麻黄＋发绿膏」的组合是给谁用的。",
         "task_type": "investigate",
-        "progress_pct": 40,
+        "progress_pct": 45,
         "estimate": 70,
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-12-06",
         "started_day": 136,
-        "recent_progress": "Day147结算（12-17夜）。收汗药＋发绿膏·第二个配方：今天无人再买白蜡（昨天整一筐够烧几天），却第二次问不出汗的药⇒他们在配新的一支，方向已从假绿转向收汗。38%→40%"
+        "recent_progress": "第二个配方浮头：他们的壹号昨夜换了配方才不化，而出不出汗也成了一味可买卖的药⇒「不出汗」不是唯一那道工序，收汗与不收汗被人当两门生意做。40%→45%"
       },
       {
         "id": "dyehouse_back_path_trace",
         "name": "染坊后院那条只有去路没有回路的路",
         "description": "染坊后院那条只有去路没有回路的路。Day139：雪天停工；替身昨日本人穿着出门一天，今日挂回、沾雪水、假绿被带下来；脚印全被雪盖。须查替身出门去了哪儿（画的路线／见的人）、墙后是什么、以及雪后这片地还剩多少可读。",
         "task_type": "investigate",
-        "progress_pct": 61,
+        "progress_pct": 65,
         "estimate": 70,
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-12-06",
         "started_day": 136,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（61%）"
+        "recent_progress": "染坊锤声回来了，大棉袄挂回墙上，白蜡牌垒到齐胸，温水盆第二次不见，土墙根多一双更小的鞋印⇒作坊在扩，规模在涨，那条只有去路没有回路的路今天又走了人。61%→65%"
       },
       {
         "id": "copy_of_palmprint_threat",
@@ -1474,7 +1468,7 @@
         "daily_limit": 15,
         "started_at": "2026-12-06",
         "started_day": 136,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（82%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（82%）"
       },
       {
         "id": "multi_carrier_cross_check",
@@ -1487,7 +1481,7 @@
         "daily_limit": 10,
         "started_at": "2026-12-06",
         "started_day": 136,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（39%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（39%）"
       },
       {
         "id": "wrist_seam_trace",
@@ -1500,7 +1494,7 @@
         "daily_limit": 10,
         "started_at": "2026-12-07",
         "started_day": 137,
-        "recent_progress": "Day147结算（12-17夜）。替身腕口接缝：壳的蜡手在秤前出汗化开，掌心一层油光、指根软塌⇒蜡手出汗即化已当众验过；腕口接缝与蜡拓过期这条线随之更近一步。86%→88%"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（88%）"
       },
       {
         "id": "wrist_mark_leak_trace",
@@ -1508,15 +1502,15 @@
         "description": "她补在旧右手手套腕口内侧的那道歪针脚灰线，被姜家那捆灰线带进第五家柴棚，成为他们接腕时的标尺。Day139：他们取走铜匠的手做「手一」⇒ 泄位源头扩散到第三方；仍须追灰线来路、旧手套被谁拿走、灰线还有几段在外头。",
         "task_type": "investigate",
         "progress_pct": 56,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（56%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（56%）"
       },
       {
         "id": "wushi_shouyi_identity",
         "name": "「伍 · 手一」是不是她·新账第一行身份确认",
         "description": "石场厚账换新，横木刻「伍」，页脚被涂掉的那行从纸背透出「伍 · 手一」。Day139 实见：第一格填上炭笔画的三指掌形 ⇒ 手一＝缺三指铜匠，她不是第一个，第二格仍空。须确认她排第几、下一格填谁、肆批与伍批的先后。",
         "task_type": "investigate",
-        "progress_pct": 93,
-        "recent_progress": "Day147结算（12-17夜）。「伍·手一」是不是她：厚账第二格填上炭笔反的左手掌形，他们手上现在有手一（铜匠）、手二（她）、手三（孩子）、手四（反手）⇒她不是第一个，也不重要了。93%→95%",
+        "progress_pct": 96,
+        "recent_progress": "城西肆今天第二个「手」出现：活人应的是「陆·手一·城南·柒」——同样的手一，落在城南柒号上，说明「手」的编号另有一套，不是按人走的。93%→96%",
         "created_date": "2026-12-08"
       },
       {
@@ -1530,7 +1524,7 @@
         "daily_limit": 15,
         "started_at": "2026-12-09",
         "started_day": 139,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（39%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（39%）",
         "created_date": "2026-12-09"
       },
       {
@@ -1544,7 +1538,7 @@
         "daily_limit": 15,
         "started_at": "2026-12-09",
         "started_day": 139,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（35%）",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（35%）",
         "created_date": "2026-12-09"
       },
       {
@@ -1559,17 +1553,17 @@
         "started_at": "2026-12-09",
         "started_day": 139,
         "created_date": "2026-12-09",
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（18%）"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（18%）"
       },
       {
         "id": "bai_zi_notice_and_unsealed_token",
         "name": "药铺告示的「白」字与姜家不封蜡掌形牌·新名目",
         "description": "药铺门板今日换成新的告示，只露出「白」字（白蜡？还是新登记的名目？）；姜家墙上新钉了一枚不封蜡的掌形牌、正面朝外。须查清：新告示登记的是什么名目、逾时后果如何；不封蜡＝不销号＝牌要自己来领，还是不封蜡＝不必封就敢挂。合法入口＝街面看得见的告示与牌，不取不碰。",
         "task_type": "investigate",
-        "progress_pct": 69,
+        "progress_pct": 73,
         "started_at": "2026-12-10",
         "started_day": 140,
-        "recent_progress": "Day147结算（12-17夜）。今日此线无新进展，维持原判（69%）",
+        "recent_progress": "姜家门今天开一条缝、屋里两个人压嗓说话、桌凳又搬走、墙根多一口空的小铜锅⇒按手那摊事没撤，是搬进去继续办。69%→73%",
         "created_date": "2026-12-10"
       },
       {
@@ -1577,20 +1571,20 @@
         "name": "石场无字薄册第一格·点名表追查",
         "description": "石场台面多出一本无字薄册：格子表，左边画一只手的轮廓、右边空着——不是记录本，是待填的表。第一格是谁、什么时候填、填了是不是就要本人按一次活掌。",
         "task_type": "investigate",
-        "progress_pct": 84,
+        "progress_pct": 87,
         "estimate": 70,
         "estimated_days": 12,
         "daily_limit": 15,
         "started_at": "2026-12-11",
-        "recent_progress": "Day147结算（12-17夜）。石场无字薄册第一格：砣架挂回四枚，厚账换回最厚的一本，第二格填上炭笔掌形——拇指在另一边，是一只反的左手⇒他们浇第二只时把左右弄反了，第一次犯错是因为第一次在赶。80%→84%"
+        "recent_progress": "厚账今天没换本，第二格描粗、第三格仍空，第一格那道横线没有被抹回去⇒账没有作废，只是多记了一层。84%→87%"
       },
       {
         "id": "first_number_call_register",
         "name": "壹号叫号与明日城西肆登记应对",
         "description": "城西布行肆号秤前挂出号牌「白蜡登记·壹号·伍·手二」＝她自己，明日12-13就是白蜡登记日。须先想出「一个不交手的理由」站在秤前，并弄清砣架底下那枚新刻「陆」是哪一批、匠人街作坊连夜搬去了哪里。",
         "task_type": "investigate",
-        "progress_pct": 48,
-        "recent_progress": "Day147结算（12-17夜）。壹号叫号与城西肆登记应对：叫号连着第三天是代称者·年轻女子；今天壳应名后没有落笔，她自己的号这一行没有续上——「壹号，今天不算」。45%→48%",
+        "progress_pct": 52,
+        "recent_progress": "昨天没续上的那一行今天续上了（壹号·伍·手二·城西·肆·十八日·到），她今天没有上前；叫号第一次不是单线，秤后连念两号。48%→52%",
         "created_date": "2026-12-12"
       },
       {
@@ -1598,8 +1592,8 @@
         "name": "明日二次登记：当众应名与旧壳子取舍",
         "description": "明日城西肆二次登记。她必须站在二十几双眼睛能被看见的地方，当众应一声名；同时不能再用今天这张脸，需从送蜡姑娘／卖炭姑娘的旧壳子里挑一个还能用的，并决定自己还怎么还。",
         "task_type": "investigate",
-        "progress_pct": 87,
-        "recent_progress": "Day147结算（12-17夜）。明日二次登记·当众应名与旧壳子取舍：今天秤前应名的是壳不是她；壳烂手被从后巷带走重浇⇒明天秤前还会有第二只（反手那只），她要不要让那第二只也烂？84%→87%",
+        "progress_pct": 92,
+        "recent_progress": "壳第二次应名、今天有手、今天没化，秤后照落笔⇒它已经能顶住她的号，而她选择不上前；今日第二次登记完成。87%→92%",
         "created_date": "2026-12-13"
       },
       {
@@ -1608,7 +1602,7 @@
         "description": "明天他们要重排所有号（匣中少一块牌、册上多一个洞），壹号将排第一；同时城南在做第二个壹号（一大一小两件棉袄、一摞未修圆的白蜡掌形牌）。须查清：重排后她的位次与新的叫号规矩、第二个壹号是谁、她要做的第三张脸和「很多个背炭筐的人」怎么让每张脸都用得比他们快。",
         "task_type": "investigate",
         "progress_pct": 41,
-        "recent_progress": "Day147结算（12-17夜）。重排所有号与「很多个背炭筐的人」：白蜡掌形牌垒到齐腰（昨天到膝盖），货棚今天又有两只箱子⇒产量还在涨；渡口背筐的女人今天四个，她的数是「做三只、坏一只、剩两只」。38%→41%"
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（41%）"
       },
       {
         "id": "shell_hand_source_and_workshop_split",
@@ -1616,13 +1610,13 @@
         "description": "城南那件大棉袄应了名却没有手——做手要活手，他们的活手从哪儿来？同时追城南作坊拆开搬往的三处（锤台空、炭火熄、蜡没干就搬），以及他们失败一次后去找「谁没做手」的路径。",
         "task_type": "investigate",
         "progress_pct": 27,
-        "recent_progress": "Day147结算（12-17夜）。壳为什么没有手·城南作坊拆开搬去哪三处：今天三条线同时开——匠人街铜匠自己开摊（刻我掌纹的掌模不见了，多一副灌了半模蜡的空模）、姜家门开一条缝在熬蜡（第三只的料昨天就送来了）、脚行秤盘压着新木板拓手⇒做模、浇蜡、拓手分头进行，壳的手来自活人拓模。22%→27%",
+        "recent_progress": "Day148结算（12-18夜）。今日此线无新进展，维持原判（27%）",
         "created_date": "2026-12-15"
       },
       {
         "id": "shell_took_her_number",
         "name": "壳顶了她的壹号·冒名怎么辩",
-        "progress_pct": 23,
+        "progress_pct": 28,
         "estimate": 80,
         "estimated_days": 15,
         "daily_limit": 15,
@@ -1630,23 +1624,36 @@
         "created_date": "2026-12-16",
         "task_type": "investigate",
         "description": "城西肆册子上「壹号·伍·手二·城西·肆·十六日·到」写的是城南那件大棉袄——它的手是她右手的蜡拓。她从「壹号」变成了冒名者：再出现即被指为冒名。须查明：这一行是谁写的、代称者为何连着两天坐秤后、划掉旧行与写上新行的是不是同一双手、以及册子之外有没有第二本记号的地方（谁能证明那天到场的是活人）。",
-        "recent_progress": "Day147结算（12-17夜）。壳顶她的壹号：城西肆第三天应名「壹号·伍·手二」的仍是那件大棉袄，蜡手当场化开、女子没落笔、昨天那行没有续上⇒冒名者今天自己先烂⇒号被顶的事实再次坐实，同时证明顶来的号撑不过一天。18%→23%"
+        "recent_progress": "她的号在册子上从此是一块蜡：那行续上的是壳的「壹号·伍·手二·城西·肆·十八日·到」，宫磊点破——从今天起她的数法要改成数他们收了几个活人。23%→28%"
       },
       {
         "id": "shell_lifespan_counting",
         "name": "壳的寿命计数法",
         "description": "宫磊给的第八次改法：不再数他们做不出的那一样，改为数他们做出来的东西能撑几天（蜡手出汗即化，假绿遇汗即化，Day135已验）。要记：过了按手关的那一个，明后天会先坏；盯他们的次序——先找会做手的人，再找要抄的人。",
         "task_type": "investigate",
-        "progress_pct": 10,
-        "recent_progress": "Day147结算（12-17夜）。计数法第九次改「数他们的东西第几天烂、烂在哪儿」第一次出数：城西肆壳的蜡手在秤前出汗化开（掌心油光、指根软塌、印子糊成一摊、板面留蜡水），秤后女子没有落笔，只说「壹号，今天不算」，昨天那一行没有续上⇒他们的壹号是一天货⇒第一天出数：做三只、坏一只、烂在掌心。0%→10%（突破）"
+        "progress_pct": 15,
+        "recent_progress": "他们的壹号今天没有坏——同一块板、同一件大棉袄，印子清楚不化不软，秤后落了笔「壹号·伍·手二·城西·肆·十八日·到」⇒他们昨夜改了配方，一天的数法作废；壳不再按天数烂，要另找它的坏点。10%→15%"
       },
       {
         "id": "live_hand_mold_line",
         "name": "拓手线·他们开始拿真人当模子按",
         "description": "脚行秤盘上压着一块新的小木板，那孩子右手按在上面按了半个钟头一动没动；匠人街掌模不见了，姜家在熬蜡——做模、浇蜡、拓手三条流水线同时开。须查清：拓手台子的模从哪来、按的是谁的手、拓完的活手去哪儿，以及脚行那块新木板是谁搬来的。",
         "task_type": "investigate",
-        "progress_pct": 0,
-        "recent_progress": "Day147结算（12-17夜）。今日新开：三线同时开，拓手线是三条里最新的一条，盯线不盯号。0%→0%（新立）"
+        "progress_pct": 10,
+        "recent_progress": "他们今天把拓手线从「拿壳当模」推到「拿活人当模」：城西肆念「陆·手一·城南·柒」，一个瘦高男人应名按板，出汗，秤后给一枚铜牌另数两个铜板；他们开始收活人当料。0%→10%（突破）"
+      },
+      {
+        "id": "count_live_persons_taken",
+        "name": "数他们收了几个活人",
+        "description": "数法从「他们的成品第几天烂」改成「他们收了几个活人」——城西肆每念一个活人的号，按一次手，领一枚铜牌加两个铜板。今日起计：1。要盯的是谁在劝人、劝人的那个在哪个位置，以及连着按三天手的人手会不会抖、拿了两个铜板的人晚上会不会去买酒。",
+        "task_type": "investigate",
+        "progress_pct": 5,
+        "started_at": "2026-12-18",
+        "created_date": "2026-12-18",
+        "estimate": 60,
+        "estimated_days": 12,
+        "daily_limit": 15,
+        "recent_progress": "Day148结算（12-18夜）。新立：他们今天开始收活人，第一个是城南柒号·手一·瘦高男人；计数从 1 起。0%→5%"
       }
     ],
     "staged": [],
@@ -1983,10 +1990,18 @@
         "id": "north_gate_stone_scale",
         "completed_date": "2026-12-12",
         "name": "北门石场那杆大秤与过秤的人"
+      },
+      {
+        "id": "name_protection_rule",
+        "name": "名字不外泄·手可以被量但名字不能说",
+        "progress_pct": 100,
+        "description": "手的特征已被满城打听（有人来脚行问「手上带青的姑娘」，生面孔没留名）。守住名字本身：被问不答、不慌、不跑——「名字可以被量、被模、被抄、被替，名字不能」。",
+        "completed_date": "2026-12-18",
+        "recent_progress": "Day148结算（12-18夜）。100%→100%，目标完成。"
       }
     ],
-    "last_settled": "2026-12-17",
-    "settled_day": 147
+    "last_settled": "2026-12-18 148",
+    "settled_day": 148
   },
   "today_mood": "十二月十八，闭册后第三十六日，恢复期第五十八日。今天是**坏事**——而且是**两件坏事叠在一起**：①**他们的壹号今天没有坏（14:00·城西肆·突发事件·坏事）**：昨天壳的蜡手在秤前出汗化开、秤后女子说「壹号，今天不算」，她以为她算出「**他们的壹号是一天货**」；今天同一件大棉袄、同一块板子，**手按下去掌心不发亮、指根不软塌、按出的印子清清楚楚、边缘干净** ⇒ ⇒ 秤后那女子**落了笔**：「**壹号 · 伍 · 手二 · 城西 · 肆 · 十八日 · 到**」⇒ ⇒ 昨天**没有续上的那一行，今天续上了** ⇒ ⇒ 「**他们的壹号不是一天货了。他们昨夜改了配方。**」⇒ ⇒ 她昨天那套数法**第一次作废**——不是数错了，是**他们改了**；②**更坏的那一件：他们今天开始收活人**（14:00·城西肆）：秤后那女子**又念了一个号**——「**陆 · 手一 · 城南 · 柒**」⇒ ⇒ 从人堆里走出来一个**瘦高男人**（短褐、指节粗大、虎口一层老茧），应「**到**」，伸出右手按上板子 ⇒ ⇒ 印子清清楚楚，**出了汗**（汗不化，因为是真手）⇒ ⇒ 秤后那女子推给他**一枚铜牌**（不是白蜡牌）另数**两个铜板** ⇒ ⇒ 「**他们不只是在做壳，他们在收活人：按一次手，一枚铜牌加两个铜板。**」⇒ ⇒ 医棚老修女今天两句最冷：「**昨天药铺被第三次问不出汗的药——这次不是问，是买，买了七包，给的是铜板。**」「**今天早上有个瘦高个子男人来换过药，他说他在城西肆按了手，领了两个铜板，他手心现在不出汗——他从昨天起，手心一直是干的。**」⇒ ⇒ 「**他们不是在做壳，他们是在改人——而且改的是真的人。人比壳耐用，人还自己送上门。**」；③**秤后的眼睛今天一次都没有抬**（昨天她第一次往人堆里扫、扫到她这一处停了半息）⇒ ⇒ 「**昨天她开始找人。今天她不用找了——活人自己会来。**」；④**她自己的对策今天出了错**（这是最扎她的一处）：昨天医棚老修女给她一小把粗盐，说「**你要手变，就天天用粗盐搓**」，她要把自己变成一双「**干过别的活的手**」⇒ ⇒ 今天上午她搓完，**右手虎口起了一层茧** ⇒ ⇒ 而今天下午在城西肆应名的那个瘦高男人，**虎口一层老茧、指节粗大、掌心发红** ⇒ ⇒ 追踪者：「**你想变成一双干过别的活的手。可是干过别的活的手，是这城里最普通的手——搬货的、拉车的、劈柴的，全是那种手。你不是在变得不可复制，你是在变得最可复制。**」⇒ ⇒ 「**满城都是他们的料。我昨天亲手把自己搓成了他们的料。**」；⑤**其他各处**：石场**两点火把**、砣架**多挂了一枚新的（第五枚，无字）**、厚账**没换本**、**第二格那只反的左手被描粗了一圈**（描粗不是改，是记）、台面上多了一小堆**新锯的薄木片——阴刻的一只手** ⇒ ⇒ 「**他们改做阴模了。阴模浇出来是正手。昨天那个错今天修好了——修好的代价是：他们要再要一次手。**」；匠人街**没开摊**，摊边多了一块小木牌「**一副模，五个铜板**」，铜匠昨天那句「做手不是我一个人」今天后面多了半句：「**做模的只有我**」⇒ ⇒ 「**他昨天是抱怨，今天是抬价。他们接受了这个价。**」；姜家门开着一条缝、屋里两个人压嗓说话、**桌凳又搬走了**、墙根多了一口**空的小铜锅**、婆子一句「**昨天有个活人来问，说按了手能领两个铜板**」；脚行那孩子**今天来上工了**（昨天没来），**右手戴着一副新的粗麻手套**，秤盘上**小木板不见了**、换了一块**更大的阴模**、**他两只手都摊着**（昨天左手握拳）⇒ ⇒ 「**他昨天握拳，今天摊手。他不再抵抗了——或者他学会了：抵抗没有用，不抵抗有两个铜板。**」；染坊**锤声回来了**、墙上挂回大棉袄、白蜡牌**垒到齐胸**、温水盆**第二次不见**、土墙根**多了一双更小的鞋印**；⑥**宫磊三句**：「**好消息：他们开始收活人——活人会自己露馅。一个连着按三天手的人，手会抖；一个拿了两个铜板的人，晚上会去买酒。壳会化，人会说话。**」「**坏消息：他们那一行今天续上了，你的号在册子上从此是一块蜡；他们的壳也不再是一天货——你的数法从今天起要改：数他们收了几个活人。**」「**最要紧的一条：你换手的方向错了。茧、汗、虎口的老茧，都能拓，也能改。你唯一拓不出来的是『今天』——你昨天搓出来的那双手，和你明天搓出来的那双手，不是同一双手。他们拓的是纹，拓不了这个人今天干过什么。**」；⑦**追踪者三条**：「**你昨天数的那个数今天作废——作废的数也是数：它告诉你他们的工序里有人能改配方。**」「**他们今天收活人。你要问的已经不是『他们要谁』，是『谁在劝人』，『劝人的那个在哪个位置』。**」「**你昨天开始搓粗盐。你不是在变得不可复制，你是在变得最可复制。**」",
   "mood_date": "2026-12-18",
@@ -2404,6 +2419,6 @@
     ]
   },
   "mood_reason": "恢复期第五十八日·主线从「**他们的成品会自己坏**」翻到「**他们的成品不坏了，而他们开始收活人**」⇒ **从「他们的工序有缝」翻到「他们的工序会自己补上，而且他们已经不需要我的缝了**」。①**昨天那套数法今天第一次作废**：昨天她数出「他们的壹号是一天货，烂在掌心出汗」⇒ ⇒ 今天同一只壳按下去**不出汗、不化、印子清清楚楚** ⇒ ⇒ 秤后那女子**落了笔**、那一行**续上了** ⇒ ⇒ 「**不是她的数错了，是他们昨夜改了配方。**」⇒ ⇒ 追踪者：**作废的数也是数**——它第一次告诉她：他们的工序里**有人会算、会改、会连夜重做**；②**但坏事有更冷的一层**：他们**不需要改好的壳了**，他们**直接收活人**——按一次手，一枚铜牌加两个铜板 ⇒ ⇒ 而**活人不需要蜡、不需要模、不需要熬**，只要**人愿意来** ⇒ ⇒ 「**壳会化，人会说话。所以他们两条路都留着：造壳（快，会坏）＋收人（慢，不坏）。**」③**最冷的一处是药**：老修女转述——药铺**第三次**被问不出汗的药，这次**是买不是问，买了七包，给的是铜板**；而那个来换药的瘦高男人说，他**在城西肆按了手，手心从此不出汗** ⇒ ⇒ 「**他们不是在做壳，他们是在改人——而且改的是真的人。**」⇒ ⇒ 昨天的结论「他们不是在做壳，他们是在改人」今天**落到一个具体的人身上**；④**最扎她的一处是她自己**：昨天老修女给她粗盐，让她把右手搓成「**干过别的活的手**」⇒ ⇒ 今天她搓出虎口的茧，而今天应名的那个男人**虎口一层老茧、指节粗大、掌心发红** ⇒ ⇒ 追踪者：**干过别的活的手是这城里最普通的手，满城都是他们的料** ⇒ ⇒ 「**我昨天亲手把自己搓成了他们的料。**」⇒ ⇒ 抄件第十八次的新规矩第三条：「**我要换的不是茧，是『今天』——昨天搓的、今天搓的、明天搓的，不是同一双手。**」⑤**秤后的眼睛今天一次都没有抬**：昨天她第一次往人堆里扫、扫到她这一处停了半息 ⇒ ⇒ 今天她**全程低头念号、落笔、发牌** ⇒ ⇒ 「**昨天她开始找人。今天她不用找了——活人自己会来。**」⇒ ⇒ 而艾莉亚今天**没有上前**；⑥**未解**：秤前板面那道白痕**被擦过**（边角还留一线白，擦不干净）——擦它的人留了什么；脚行那块小木板去了哪里、换成的大阴模是谁做的；石场第二格那只反的左手被**描粗**了——描粗是记错不是改错，那它到底是**浇反**还是**拓反**（答案在木模的哪一面）；药铺那七包不出汗的药**抹在谁身上**（瘦高男人？孩子？还是秤后那女子）；姜家今天**屋里那两个人**是谁；铜匠的价「**一副模，五个铜板**」是谁给的；孩子今天**两只手都摊着**——他是被收买了，还是被磨服了；她自己：右手虎口那层茧**要不要刮掉**（刮掉就又是那双白净的、他们拓过的手），还是**留着**（留着就是一双他们最不缺的手）。",
-  "last_settled": "2026-12-17",
-  "settled_day": 147
+  "last_settled": "2026-12-18 148",
+  "settled_day": 148
 }
