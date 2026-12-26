@@ -8,8 +8,8 @@
 - 技能：基础剑术Lv.2 / 风魔法Lv.1 / 紧急闪避Lv.1 / 火魔法Lv.1(提升完成·第三段10秒突破·收招干脆·Day60·100%完成)
 
 ## 目标进度
-- live_hand_mold_line：68%（Day155结算（12-25夜）。夜里石碾旁三个人在碾盘上直接压一只真手（手腕系绳），碾盘边留下一枚比她左手小一圈的干蜡掌块⇒ 他们连模都省了，直接用手压。（68%））
-- count_live_persons_taken：60%（Day155结算（12-25夜）。计数法第七次改：数他们要几种手——做成0、养0、浇模3、熟手待收7、门边手套0；医棚不再登记人，改成取手的地方。（60%））
+- live_hand_mold_line：66%（Day155结算（12-25夜）。夜里石碾旁三个人在碾盘上直接压一只真手（手腕系绳），碾盘边留下一枚比她左手小一圈的干蜡掌块⇒ 他们连模都省了，直接用手压。（68%））
+- count_live_persons_taken：63%（Day155结算（12-25夜）。计数法第七次改：数他们要几种手——做成0、养0、浇模3、熟手待收7、门边手套0；医棚不再登记人，改成取手的地方。（60%））
 
 ✅ - blank_ledger_first_cell_trace：100%（Day152结算（12-22夜）。厚账她那行以「空」结账、第四格底下长出「廿一·养」⇒ 第一格「量不到」的线到底了，目标完成。）
 
@@ -313,7 +313,7 @@
 - mark_erased_by_hand：38%（Day153结算（12-23夜）。姜家灰被抹平重铺、浅坑留着⇒ 注销记号他们有固定做法。）
 - temple_footprint_owner_trace：27%（Day153结算（12-23夜）。今日此线无新进展，维持原判（27%））
 - gate_pass_by_row：66%（Day153结算（12-23夜）。今日此线无新进展，维持原判（66%））
-- north_gate_stone_scale：100%100%（）
+- north_gate_stone_scale：0%100%（）
 - third_wax_line_red：60%（Day153结算（12-23夜）。今日此线无新进展，维持原判（60%））
 - cui_family_outside_line：39%（Day153结算（12-23夜）。今日此线无新进展，维持原判（39%））
 
@@ -322,7 +322,7 @@
 - foot_line_new_hand_trace：100%（Day150结算（12-20夜）。那孩子今天没来上工，新手套挂在北口修车棚门边、右手指头冻疮疤，另一只指头齐根剪掉⇒他已经被收进去了；他递的最后一样东西（带半个炭笔字「柒」的白蜡）已经递完。98%→100%——目标完成）
 - foot_line_first_weighing_trace：81%（Day153结算（12-23夜）。今日此线无新进展，维持原判（81%））
 - fake_footprint_deception_trace：62%（Day153结算（12-23夜）。新规矩「路上也不留记性」：撒成一条线的白蜡屑与浅车辙当场扫掉抹平⇒ 他们找的是有记性的地方。）
-- palmprint_sample_trace：71%（Day153结算（12-23夜）。姜家灰上她按的左手掌印旁压着一张同纹白蜡片⇒ 她亲手递出了新样本。）
+- palmprint_sample_trace：74%（Day153结算（12-23夜）。姜家灰上她按的左手掌印旁压着一张同纹白蜡片⇒ 她亲手递出了新样本。）
 - sweat_grease_second_formula_trace：54%（Day153结算（12-23夜）。今日此线无新进展，维持原判（54%））
 - dyehouse_back_path_trace：70%（Day153结算（12-23夜）。今日此线无新进展，维持原判（70%））
 ✅ - copy_of_palmprint_threat：100%（Day152结算（12-22夜）。九副养着的手套＋一片真掌纹的蜡⇒ 纹路级替身已经做出真的那一批，目标完成。）
@@ -347,45 +347,46 @@
 
 - number_renumber_and_many_coal_baskets：55%（Day153结算（12-23夜）。今日此线无新进展，维持原判（52%））
 
-- shell_hand_source_and_workshop_split：45%（Day153结算（12-23夜）。今日此线无新进展，维持原判（45%））
+- shell_hand_source_and_workshop_split：50%（Day153结算（12-23夜）。今日此线无新进展，维持原判（45%））
 - south_gate_item_name_precedes：39%（Day153结算（12-23夜）。告示「空名者免验·先入养·先入养者先得牌」⇒ 又一个先写下的名目，实物还没到。）
 - hand_mold_false_patina_trace：81%（Day153结算（12-23夜）。今日此线无新进展，维持原判（78%））
 - sweatless_drug_buyer_trace：60%（Day153结算（12-23夜）。今日此线无新进展，维持原判（60%））
 - third_position_empty_slot_trace：64%（Day153结算（12-23夜）。今日此线无新进展，维持原判（64%））
 - shell_took_her_number：65%（Day153结算（12-23夜）。厚账上第二个「空」、北口门口「空」字牌⇒ 号从她身上剥下来，成了可发给任何人的名目。）
-- shell_lifespan_counting：51%（Day155结算（12-25夜）。计数法第七次改：不数他们做成几只，改数他们要几种手⇒ 计数对象从成品换成了品类。（51%））
+- shell_lifespan_counting：52%（Day155结算（12-25夜）。计数法第七次改：不数他们做成几只，改数他们要几种手⇒ 计数对象从成品换成了品类。（51%））
 - token_three_segment_number_check：30%（Day155结算（12-25夜）。义庄名册「城南柒·手三·熟·廿四」「手四」——陆那个号段里已经收进别人的手⇒ 号段是收手的位子，不一定是那个人。（30%））
 - jiang_drug_supply_line：40%（Day155结算（12-25夜）。医棚不登记人了，帘里换成数钱的老头，帘后抬出一块门板上的死人手⇒ 药那条线今天断在取手上。（40%））
 
 - **Day146 Lore（12-16夜）**：号被顶日——匠人街木架上多了一副照着她右手蜡拓刻好的掌模，铜匠摊第五天空着但炉子热着；城西肆秤前搬来姜家的按手平板，壳伸出那只蜡手过了关，代称者落笔写下「壹号·伍·手二·城西·肆·十六日·到」——那一行本来是她的；石场第一格被炭笔划横（划旧写新，不是毁是换），砣四枚一枚没挂回；宫磊：蜡手出汗就化，你的号可以被抢，你的手不能被复制。
 
 - count_copper_tokens_in_out：41%（Day155结算（12-25夜）。城西肆柱上「空」牌被摘、九钩只剩七枚无字牌，柱脚地上被扔掉一枚写着「不称了」⇒ 牌子是他们自己丢的。（41%））
-- scar_trace_vigilance：24%（Day153结算（12-23夜）。他们要拓的不止纹路——她左手在姜家灰上的掌纹已被取走，疤仍是唯一认得出她的东西。）
-- b_rank_earn_money：100%0%（）
-- upgrade_equipment：100%0%（）
-- ancient_research：100%0%（）
-- submit_expedition_report：100%0%（）
-- explore_north：100%0%（）
-- explore_new_world：100%0%（）
-- c_rank_interview：100%0%（）
-- buy_new_sword：100%0%（）
-- complete_10_tasks：100%0%（）
-- c_rank_explore：100%0%（）
-- b_rank_promotion：100%0%（）
-- save_3000：100%0%（）
-- b_rank_assessment：100%0%（）
-- investigate_black_robes：100%0%（）
-- fire_magic_training：100%0%（）
+- scar_trace_vigilance：30%（Day153结算（12-23夜）。他们要拓的不止纹路——她左手在姜家灰上的掌纹已被取走，疤仍是唯一认得出她的东西。）
+- b_rank_earn_money：0%0%（）
+- upgrade_equipment：0%0%（）
+- ancient_research：0%0%（）
+- submit_expedition_report：0%0%（）
+- explore_north：0%0%（）
+- explore_new_world：0%0%（）
+- c_rank_interview：0%0%（）
+- buy_new_sword：0%0%（）
+- complete_10_tasks：0%0%（）
+- c_rank_explore：0%0%（）
+- b_rank_promotion：0%0%（）
+- save_3000：0%0%（）
+- b_rank_assessment：0%0%（）
+- investigate_black_robes：0%0%（）
+- fire_magic_training：0%0%（）
 - resonance_device_investigation：100%（Day170结算。共鸣器激活成功，追踪者交付。68%→100%——目标完成！）
 - star_stone_abnormal_surge：100%（Day86结算。完整共振测试通过，波动完全平息。15%→100%——目标完成！）
 - trace_anon：100%（Day94结算。锁定：割指、收铜箍皮、清空布罗摊、派推车回收的是同一人——代称「断指」，真名残存「叁」字；追踪者忆起老库信标工坊三年前废止时最后一任监工姓「叁」，老工人背后叫「叁先生」，管的正是器具移交。匿名者本人锁定。99%→100%完成！）
 
-- raise_hand_seven_day_process：48%（Day155结算（12-25夜）。石场纸条换成「收熟手·不养·入即成」，厚账写「养·〇·〇」，昨天那个「止」字被刀刮掉⇒ 养手七日这道工序被他们自己抹了。（48%））
+- raise_hand_seven_day_process：49%（Day155结算（12-25夜）。石场纸条换成「收熟手·不养·入即成」，厚账写「养·〇·〇」，昨天那个「止」字被刀刮掉⇒ 养手七日这道工序被他们自己抹了。（48%））
 - burnt_si_token_owner：20%（Day153结算（12-23夜）。她带草垫回姜家，灰已被抹平重铺，半枚刻「肆」的烧牌被取走只剩浅坑⇒ 旧证据被销毁，新线索顶替。）
 - empty_name_copy_trace：40%（Day153结算（12-23夜）。厚账上第二个「空」、城西肆柱上钉起「空」字木牌＋牌下九枚无字铜牌、北口门口另立「空」字牌按手进屋⇒ 她的废号成了通用招牌。）
-- empty_token_first_batch_trace：40%（Day155结算（12-25夜）。「空」字木牌被他们自己摘下只剩两个钉孔，无字牌九枚减到七枚⇒ 第一批「空」这个名目被弃。（40%））
-- north_gate_cut_finger_mold_trace：5%（Day155结算（12-25夜）。北口砣架空了只剩一圈绳印，门边一副手套都不剩，牌换成「熟」字，院里新辙往南⇒ 连剪指头的手工都停了，工序整体搬去城南。（5%））
-- jiang_backyard_ruler_hand_trace：8%（Day155结算（12-25夜）。姜家后院灰上排出一列三个右手掌形凹，最大的与她左手一样大、连她无名指侧那道疤都量进去了；义庄木盆里泡着封蜡小手⇒ 他们照着她的左手批量浇模。（8%））
-- find_love：100%（Day154结算（12-24夜）。新开/更新目标。）
+- empty_token_first_batch_trace：36%（Day155结算（12-25夜）。「空」字木牌被他们自己摘下只剩两个钉孔，无字牌九枚减到七枚⇒ 第一批「空」这个名目被弃。（40%））
+- north_gate_cut_finger_mold_trace：6%（Day155结算（12-25夜）。北口砣架空了只剩一圈绳印，门边一副手套都不剩，牌换成「熟」字，院里新辙往南⇒ 连剪指头的手工都停了，工序整体搬去城南。（5%））
+- jiang_backyard_ruler_hand_trace：14%（Day155结算（12-25夜）。姜家后院灰上排出一列三个右手掌形凹，最大的与她左手一样大、连她无名指侧那道疤都量进去了；义庄木盆里泡着封蜡小手⇒ 他们照着她的左手批量浇模。（8%））
+- find_love：0%（Day154结算（12-24夜）。新开/更新目标。）
 
-- morgue_mature_hand_collection_line：0%（Day155结算（12-25夜）。新开目标——从义庄门口排队交手的七个人与木盆里那双手查起。）
+- morgue_mature_hand_collection_line：8%（Day155结算（12-25夜）。新开目标——从义庄门口排队交手的七个人与木盆里那双手查起。）
+- workshop_back_to_north_line：0%（Day156结算（12-26夜）。新目标开线——顺着那道往北的新辙与被擦掉的绳印，查他们搬回城北的新址。）
